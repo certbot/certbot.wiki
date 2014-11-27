@@ -32,7 +32,6 @@ crypto_util.py contains cryptographic functions.
 #### Schematas
 acme.py and the schematas are meant to validate the protocol messages.  They confirm that all fields in all messages are appropriate which should aid in testing, debugging and the security of the project.  Messages are verified in both the outbound and inbound directions.
 
-
 ### Configuration and Saving with Augeas
 
 #### Augeas Configuration - all configuration changes are handled by Augeas which uses
@@ -87,6 +86,13 @@ There are plenty of examples throughout the code.
 Normal Augeas configuration changes do not modify files until all of the
 changes are saved.
 The main function is Configurator.save(title=None, temporary=False)
+
+## Style Guide
+
+Please follow this [style guide](https://google-styleguide.googlecode.com/svn/trunk/pyguide.html)
+We are using [Sphinx](http://sphinx-doc.org/) for documentation.  Please try to follow the general structure already found in the code. Client.py provides a few good examples of this.
+
+Helpful tool for maintaining PEP 8 style. [pep8](https://pypi.python.org/pypi/pep8).  Please use the latest version from pip.
 
 ## Notes on Security
 
