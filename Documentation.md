@@ -95,11 +95,11 @@ We are using [Sphinx](http://sphinx-doc.org/) for documentation.  Please try to 
 
 Thanks to @kuba for establishing the guidelines.
 
-###Tools to maintain proper style
+####Tools
 
-PEP 8 style. [pep8](https://pypi.python.org/pypi/pep8).  Please use the latest version from pip.
+PEP 8 style. [pep8.py](https://pypi.python.org/pypi/pep8).  Please use the latest version from pip.
 
-[Pylint](http://www.pylint.org/)
+Static analyzer for Python required by style guide. [Pylint](http://www.pylint.org/)
 
 ## Notes on Security
 
