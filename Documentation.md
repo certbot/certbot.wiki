@@ -90,9 +90,16 @@ The main function is Configurator.save(title=None, temporary=False)
 ## Style Guide
 
 Please follow this [style guide](https://google-styleguide.googlecode.com/svn/trunk/pyguide.html)
+
 We are using [Sphinx](http://sphinx-doc.org/) for documentation.  Please try to follow the general structure already found in the code. Client.py provides a few good examples of this.
 
-Helpful tool for maintaining PEP 8 style. [pep8](https://pypi.python.org/pypi/pep8).  Please use the latest version from pip.
+Thanks to @kuba for establishing the guidelines.
+
+###Tools to maintain proper style
+
+PEP 8 style. [pep8](https://pypi.python.org/pypi/pep8).  Please use the latest version from pip.
+
+[Pylint](http://www.pylint.org/)
 
 ## Notes on Security
 
