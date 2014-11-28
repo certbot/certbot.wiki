@@ -1,5 +1,7 @@
 This project is extremely important for the future of the Internet, and together, we can make it a success.  There is a ton of work to be done, this list is a set of compiled issues of which we are aware.  If you would like to work on any of these sub-projects, please make an issue regarding it before you start the work. That way, everyone interested in the topic can convene and work together towards a solution in a group branch.  This list is by no means exhaustive. These ideas have just been floating around in my head for awhile, if you have ideas of your own, feel free to implement them.  All support is greatly appreciated!
 
+When submitting pull requests, please follow the [style guide](https://github.com/letsencrypt/lets-encrypt-preview/wiki/Documentation#style-guide).
+
 Obligatory mailing list plug - Client software development can be discussed on this [mailing list]
 (https://groups.google.com/a/letsencrypt.org/forum/#!forum/client-dev)
 
