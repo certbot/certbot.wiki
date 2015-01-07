@@ -1,31 +1,27 @@
 ## Documentation
+[Sphinx](http://sphinx-doc.org) documentation is available for all classes/functions.  There is a Makefile in the docs directory.
 
-### Class Overview
-#### Client
-client.py contains the main logic in the client.  
-Running sudo ./letsencrypt.py will essentially start the program in the Client.authenticate() method.  The client code isn't terribly complex and should be fairly easy to read and understand.  Note that this class also contains the revocation functionality.
+### High-level Overview
+#### client
+client.py contains the main logic in the client. It's main method is obtain_certificate.  For usage information, checkout [letsencrypt/scripts/main.py](https://github.com/letsencrypt/lets-encrypt-preview/blob/master/letsencrypt/scripts/main.py#L122)
 
-#### Configurator
-Recently refactored to allow for modular classes representing different webservers.
-Configurator (configurator.py) - abstract base class that contains the API outside classes can use to interact with the Configurator objects. As an abstract base class, all child configurators must implement all of the abstract base methods.
+The most confusing aspect about the client.py currently is the separation of Authenticator(self.auth) and Installer(self.installer).  They serve two separate purposes, but maybe an instance of the same class that can perform both functions.  More info in the next section.
 
-AugeasConfigurator(Configurator) (augeas_configurator.py) - Intended to be further subclassed, this class contains all of the methods and variables for saving and reverting configuration changes that are made with the open source project [Augeas](http://augeas.net/).  Essentially, configurator's that use Augeas can reuse all of this "save" infrastructure that is designed to be "ACID" compliant.  If the save transaction isn't executed completely, the save state will be reverted the next time the program starts, which is essential for avoiding misconfigurations.  More on the current "save" infrastructure below.
+#### Authenticators/Installers
+Defined in letsencrypt/client/interfaces.py
+Authenticator Interface - classes that can perform the domain validation challenges of the [ACME Spec](https://github.com/letsencrypt/acme-spec)
+Installer Interface - meant to represent any service that could use a TLS certificate.  If you would like to create a service that automatically installs a LetsEncrypt certificate using this client.  You should implement this interface.  We plan on revamping this shortly to provide a better, more general, API (remove idea of vhost and replace it with domain, change enable_* to something more general).  It should be possible to use the [Stand-alone Authenticator](#63) with any installer which should simplify the task considerably.
 
-ApacheConfigurator(AugeasConfigurator) (apache_configurator.py) - Represents an Apache webserver.  This configurator uses Augeas and its Httpd lens.
+##### Apache - Authenticator and Installer
+ApacheConfigurator - class that implements both the Authenticator and Installer interfaces. Uses the AugeasConfigurator as a base class.
 
-NginxConfigurator(AugeasConfigurator) (nginx_configurator.py) - Currently just a stub class.  There is an nginx lens in the Augeas project, so it should be possible to parse and edit configuration files with it.  (I have not worked with the nginx lens yet, so I do not know the difficulty in getting it production ready)
-
-#### Validator
-In order to guarantee correctness at the end of the configuration edits, I would like to implement a class that can validate standard changes.  Is HTTPS enabled for example.com?  Does it use OCSP stapling? ect...  This should provide confidence in the end result, which allows configuration changes to be reverted if the configuration isn't sufficient.  It will also be quite helpful in testing.  This is currently just a stub class.
+AugeasConfigurator (augeas_configurator.py) - Intended to be further subclassed, this class contains all of the methods and variables for saving and reverting configuration changes that are made with the open source project [Augeas](http://augeas.net/).  Essentially, configurator's that use Augeas can reuse all of this "save" infrastructure that is designed to be "ACID" compliant.  If the save transaction isn't executed completely, the save state will be reverted the next time the program starts, which is essential for avoiding misconfigurations.  More on the current "save" infrastructure below.
 
 #### Display
 Tries to separate out all output logic through the use of a "display" object.  This allows classes like the Client to simply say display.generic_menu(...) and the output will be formatted correctly depending on whether the user wanted the "text mode", "dialog mode"... or other modes in the future.
 
-#### Logging
-Simple singleton logging utility. Once instantiated (either curses, or stdout currently), you will receive all output on your chosen interface that is at or above the level of notification.  The levels include: TRACE, DEBUG, INFO, WARN, ERROR, and FATAL.  Logging takes the form of logger.error(string), logger.warn(...), logger.info(...)
-
 #### Utility Functions
-There are two files that contain utility functions, le_util.py and crypto_util.py.
+There are several files that contain utility functions, le_util.py, crypto_util.py, challenge_util.py.
 le_util.py (le = lets encrypt) functions are generic and meant to be useful throughout the project.
 crypto_util.py contains cryptographic functions.
 
@@ -34,11 +30,8 @@ acme.py and the schematas are meant to validate the protocol messages.  They con
 
 ### Configuration and Saving with Augeas
 
-#### Augeas Configuration - all configuration changes are handled by Augeas which uses
-a subset of XPath to find changes.  Since the Augeas Apache lens does not
-recursively search through Apache config files and directories that have
-been added using the "include" apache directive, I had to manually do this
-inclusion by myself.
+All current configuration changes (Apache) are handled by Augeas which uses
+a subset of XPath to find changes.  This is mostly handled in augeas_configurator.py and the apache.parser currently.  The Augeas Configurator should be capable of being extended for other types of configuration files.  See [Augeas](augeas.net) for more information.
 
 #### Saving/Restoring Files
 augeas_configurator.py has been designed such that the
