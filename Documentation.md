@@ -10,7 +10,15 @@ The most confusing aspect about client.py is the separation of Authenticator (se
 #### Authenticators/Installers
 Defined in letsencrypt/client/interfaces.py
 Authenticator Interface - classes that can perform the domain validation challenges of the [ACME Spec](https://github.com/letsencrypt/acme-spec)
-Installer Interface - meant to represent any service that could use a TLS certificate.  If you would like to create a service that automatically installs a LetsEncrypt certificate using this client.  You should implement this interface.  We plan on revamping this shortly to provide a better, more general, API (remove idea of vhost and replace it with domain, change enable_* to something more general).  It should be possible to use the [Stand-alone Authenticator](#63) with any installer which should simplify the task considerably.
+When you implement the Authenticator interface, the client expects that you can take in a list of Domain Validation challenges (named-tuples currently defined in challenge_util), and return a responses suitable for an AuthorizationRequest message (ACME dict response).
+
+If the Authenticator is incapable of solving all of the given challenges at once, it may return a None response for the challenge in its list of responses.  The client will attempt to achieve as many Authorizations as possible and will return with the updated list of outstanding challenges with a new call to perform(chall_list).
+
+Once an Authorization is received for a name. The Authenticator is notified with a list of the associated challenges via the cleanup(chall_list) call.  This allows the Authenticator to revert any configuration changes it may have made for the challenge or any other "cleanup" activity.
+
+The Authenticator may specify it's capabilities and preferences through the get_chall_pref() function.  Different Authenticators may have different capabilities, and client.py will take these into account when assigning challenges.  Not including a challenge in the list implies that the Authenticator is incapable of performing the challenge.
+
+Installer Interface - meant to represent any service that could use a TLS certificate.  If you would like to create a service that automatically installs a LetsEncrypt certificate using this client.  You should implement this interface.  We plan on revamping this shortly to provide a better, more general, API (remove idea of vhost and replace it with domain, change enable_* to something more general).  It should be possible to use the [Stand-alone Authenticator](https://github.com/letsencrypt/lets-encrypt-preview/issues/63) with any installer which should simplify the task considerably.
 
 ##### Apache - Authenticator and Installer
 ApacheConfigurator - class that implements both the Authenticator and Installer interfaces. Uses the AugeasConfigurator as a base class.
