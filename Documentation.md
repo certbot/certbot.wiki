@@ -9,21 +9,23 @@ The most confusing aspect about client.py is the separation of Authenticator (se
 
 #### Authenticators/Installers
 Defined in letsencrypt/client/interfaces.py
-Authenticator Interface - classes that can perform the domain validation challenges of the [ACME Spec](https://github.com/letsencrypt/acme-spec)
-When you implement the Authenticator interface, the client expects that you can take in a list of Domain Validation challenges (named-tuples currently defined in challenge_util), and return a responses suitable for an AuthorizationRequest message (ACME dict response).
+
+**Authenticator Interface** - classes that can perform the domain validation challenges of the [ACME Spec](https://github.com/letsencrypt/acme-spec)
+
+When you implement the Authenticator interface, the client expects that you can take in a list of Domain Validation challenges (named-tuples currently defined in challenge_util), and return a list of responses suitable for an AuthorizationRequest message (ACME dict response).
 
 If the Authenticator is incapable of solving all of the given challenges at once, it may return a None response for the challenge in its list of responses.  The client will attempt to achieve as many Authorizations as possible and will return with the updated list of outstanding challenges with a new call to perform(chall_list).
 
 Once an Authorization is received for a name. The Authenticator is notified with a list of the associated challenges via the cleanup(chall_list) call.  This allows the Authenticator to revert any configuration changes it may have made for the challenge or any other "cleanup" activity.
 
-The Authenticator may specify it's capabilities and preferences through the get_chall_pref() function.  Different Authenticators may have different capabilities, and client.py will take these into account when assigning challenges.  Not including a challenge in the list implies that the Authenticator is incapable of performing the challenge.
+The Authenticator specifies its capabilities and preferences through the get_chall_pref() function.  Different Authenticators may have different capabilities, and client.py will take these into account when assigning challenges.  Not including a challenge in the list implies that the Authenticator is incapable of performing the challenge.
 
-Installer Interface - meant to represent any service that could use a TLS certificate.  If you would like to create a service that automatically installs a LetsEncrypt certificate using this client.  You should implement this interface.  We plan on revamping this shortly to provide a better, more general, API (remove idea of vhost and replace it with domain, change enable_* to something more general).  It should be possible to use the [Stand-alone Authenticator](https://github.com/letsencrypt/lets-encrypt-preview/issues/63) with any installer which should simplify the task considerably.
+**Installer Interface** - meant to represent any service that could use a TLS certificate.  If you would like to create a service that automatically installs a LetsEncrypt certificate using this client.  You should implement this interface.  We plan on revamping this shortly to provide a better, more general, API (remove idea of vhost and replace it with domain, change enable_* to something more general).  It should be possible to use the [Stand-alone Authenticator](https://github.com/letsencrypt/lets-encrypt-preview/issues/63) with any installer which should simplify the task considerably.
 
 ##### Apache - Authenticator and Installer
-ApacheConfigurator - class that implements both the Authenticator and Installer interfaces. Uses the AugeasConfigurator as a base class.
+**ApacheConfigurator** - class that implements both the Authenticator and Installer interfaces. Uses the AugeasConfigurator as a base class.
 
-AugeasConfigurator (augeas_configurator.py) - Intended to be further subclassed, this class contains all of the methods and variables for saving and reverting configuration changes that are made with the open source project [Augeas](http://augeas.net/).  Essentially, configurator's that use Augeas can reuse all of this "save" infrastructure that is designed to be "ACID" compliant.  If the save transaction isn't executed completely, the save state will be reverted the next time the program starts, which is essential for avoiding misconfigurations.  More on the current "save" infrastructure below.
+**AugeasConfigurator** (augeas_configurator.py) - Intended to be further subclassed, this class contains all of the methods and variables for saving and reverting configuration changes that are made with the open source project [Augeas](http://augeas.net/).  Essentially, configurator's that use Augeas can reuse all of this "save" infrastructure that is designed to be "ACID" compliant.  If the save transaction isn't executed completely, the save state will be reverted the next time the program starts, which is essential for avoiding misconfigurations.  More on the current "save" infrastructure below.
 
 #### Display
 Tries to separate out all output logic through the use of a "display" object.  This allows classes like the Client to simply say display.generic_menu(...) and the output will be formatted correctly depending on whether the user wanted the "text mode", "dialog mode"... or other modes in the future.
