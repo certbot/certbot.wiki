@@ -5,7 +5,7 @@
 #### client
 client.py contains the main logic in the client. It's main method is obtain_certificate.  For usage information, checkout [letsencrypt/scripts/main.py](https://github.com/letsencrypt/lets-encrypt-preview/blob/master/letsencrypt/scripts/main.py#L122)
 
-The most confusing aspect about the client.py currently is the separation of Authenticator(self.auth) and Installer(self.installer).  They serve two separate purposes, but maybe an instance of the same class that can perform both functions.  More info in the next section.
+The most confusing aspect about client.py is the separation of Authenticator (self.auth) and Installer (self.installer).  They serve two separate purposes, but they may be an instance of the same class that can perform both functions.  More info in the next section.
 
 #### Authenticators/Installers
 Defined in letsencrypt/client/interfaces.py
