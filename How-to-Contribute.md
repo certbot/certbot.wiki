@@ -33,10 +33,6 @@ Currently, the ApacheConfigurator class only fully supports DVSNI Challenges.  W
 
 None of the recovery mechanisms are supported yet (RecoveryToken, RecoveryContact).  These should be handled by the client itself.
 
-#### Validator Class
-
-It would be great to see all webserver configuration changes be validated.  Does the webserver deliver HTTPS at the example.com? Does HTTP traffic directed towards example.com:80 get redirected correctly to HTTPS on 443? OCSP Stapling?  We should have some Validator class that can validate the proper function of HSTS, OCSP Stapling, Redirection ect.  There is a rough outline for this in interfaces.py, but a better mechanism is probably a more general approach like validate(domain, "hsts")
-
 #### Testing Framework
 
 The project would benefit from building a repository of valid configurations so we can test all changes to the code against it before pushing the code into the master branch.  The ApacheConfigurator can be initialized with any SERVER_ROOT, so it should be feasible to automate the process and provide lots of tests.  This project could use the Validator class (currently a stub) to verify correct results.
