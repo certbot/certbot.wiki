@@ -20,7 +20,7 @@ Once an Authorization is received for a name. The Authenticator is notified with
 
 The Authenticator specifies its capabilities and preferences through the get_chall_pref(domain) function.  Different Authenticators may have different capabilities, and client.py will take these into account when assigning challenges.  Not including a challenge in the list implies that the Authenticator is incapable of performing the challenge.
 
-**Installer Interface** - meant to represent any service that could use a TLS certificate.  If you would like to create a service that automatically installs a LetsEncrypt certificate using this client.  You should implement this interface.  We plan on revamping this shortly to provide a better, more general, API (remove idea of vhost and replace it with domain, change enable_* to something more general).  It should be possible to use the [Stand-alone Authenticator](https://github.com/letsencrypt/lets-encrypt-preview/issues/63) with any installer which should simplify the task considerably.
+**Installer Interface** - meant to represent any service that could use a TLS certificate.  If you would like to create a service that automatically installs a LetsEncrypt certificate using this client.  You should implement this interface.  It should be possible to use the [Stand-alone Authenticator](https://github.com/letsencrypt/lets-encrypt-preview/issues/63) with any installer which should simplify the task considerably.
 
 ##### Apache - Authenticator and Installer
 **ApacheConfigurator** - class that implements both the Authenticator and Installer interfaces. Uses the AugeasConfigurator as a base class.
