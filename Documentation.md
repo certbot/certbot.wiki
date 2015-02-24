@@ -27,17 +27,6 @@ The Authenticator specifies its capabilities and preferences through the get_cha
 
 **AugeasConfigurator** (augeas_configurator.py) - Intended to be further subclassed, this class contains all of the methods and variables for saving and reverting configuration changes that are made with the open source project [Augeas](http://augeas.net/).  Essentially, configurator's that use Augeas can reuse all of this "save" infrastructure that is designed to be "ACID" compliant.  If the save transaction isn't executed completely, the save state will be reverted the next time the program starts, which is essential for avoiding misconfigurations.  More on the current "save" infrastructure below.
 
-#### Display
-Tries to separate out all output logic through the use of a "display" object.  This allows classes like the Client to simply say display.generic_menu(...) and the output will be formatted correctly depending on whether the user wanted the "text mode", "dialog mode"... or other modes in the future.
-
-#### Utility Functions
-There are several files that contain utility functions, le_util.py, crypto_util.py, challenge_util.py.
-le_util.py (le = lets encrypt) functions are generic and meant to be useful throughout the project.
-crypto_util.py contains cryptographic functions.
-
-#### Schematas
-acme.py and the schematas are meant to validate the protocol messages.  They confirm that all fields in all messages are appropriate which should aid in testing, debugging and the security of the project.  Messages are verified in both the outbound and inbound directions.
-
 ### Configuration and Saving with Augeas
 
 All current configuration changes (Apache) are handled by Augeas which uses
