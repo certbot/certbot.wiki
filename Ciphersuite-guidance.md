@@ -60,7 +60,7 @@ https://www.ietf.org/mail-archive/web/tls/current/msg16496.html
 
 Amazon ELB explains its current ciphersuite choices at
 
-http://docs.aws.amazon.com/ElasticLoadBalancing/latest/DeveloperGuide/elb-security-policy-table.html
+https://docs.aws.amazon.com/ElasticLoadBalancing/latest/DeveloperGuide/elb-security-policy-table.html
 
 ### U.S. Government 18F ###
 
