@@ -28,7 +28,7 @@ https://tools.ietf.org/html/draft-ietf-tls-negotiated-ff-dhe-09
 
 Mozilla's general server configuration guidance is available at https://wiki.mozilla.org/Security/Server_Side_TLS
 
-Mozilla has also produced a configuration generator: http://mozilla.github.io/server-side-tls/ssl-config-generator/
+Mozilla has also produced a configuration generator: https://mozilla.github.io/server-side-tls/ssl-config-generator/
 
 ### Dutch National Cyber Security Centre ###
 
@@ -50,7 +50,9 @@ The WeakDH/Logjam research has thrown into question the safety of some existing 
 
 https://weakdh.org/sysadmin.html
 
-One of the authors clarified his view of the priorities of changes as a result of the research at
+These lists may have been derived from Mozilla's recommendations.
+
+One of the authors clarified his view of the priorities for various changes as a result of the research at
 
 https://www.ietf.org/mail-archive/web/tls/current/msg16496.html
 
