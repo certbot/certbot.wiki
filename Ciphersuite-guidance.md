@@ -32,7 +32,7 @@ Mozilla has also produced a configuration generator: https://mozilla.github.io/s
 
 ### Dutch National Cyber Security Centre ###
 
-The Dutch National Cyber Security Centre has published guidance on "ICT-beveiligingsrichtlijnen voor Transport Layer Security (TLS)" (Information Security Guidelines for Transport Layer Security (TLS)").  These are available only in Dutch at
+The Dutch National Cyber Security Centre has published guidance on "ICT-beveiligingsrichtlijnen voor Transport Layer Security (TLS)" ("Information Security Guidelines for Transport Layer Security (TLS)").  These are available only in Dutch at
 
 https://www.ncsc.nl/dienstverlening/expertise-advies/kennisdeling/whitepapers/ict-beveiligingsrichtlijnen-voor-transport-layer-security-tls.html
 
