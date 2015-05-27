@@ -44,6 +44,22 @@ Damien Giry collects recommendations by academic researchers and standards organ
 
 http://www.keylength.com/
 
+### NIST ###
+
+NISA published its "NIST Special Publication 800-52 Revision 1: Guidelines for the Selection, Configuration, and Use of Transport Layer Security (TLS) Implementations"
+
+http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-52r1.pdf
+
+and its "NIST Special Publication 800-57: Recommendation for Key Management – Part 1: General (Revision 3)"
+
+http://csrc.nist.gov/publications/nistpubs/800-57/sp800-57_part1_rev3_general.pdf
+
+### ENISA ###
+
+ENISA published its "Algorithms, Key Sizes and Parameters Report - 2013"
+
+https://www.enisa.europa.eu/activities/identity-and-trust/library/deliverables/algorithms-key-sizes-and-parameters-report
+
 ## WeakDH/Logjam ##
 
 The WeakDH/Logjam research has thrown into question the safety of some existing practice using DH ciphersuites, especially the use of standardized groups with a prime ≤ 1024 bits.  The authors provided detailed guidance, including ciphersuite lists, at
