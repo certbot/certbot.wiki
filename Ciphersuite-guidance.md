@@ -32,7 +32,7 @@ Mozilla has also produced a configuration generator: https://mozilla.github.io/s
 
 ### Dutch National Cyber Security Centre ###
 
-The Dutch National Cyber Security Centre has published guidance on "ICT-beveiligingsrichtlijnen voor Transport Layer Security (TLS)" ("Information Security Guidelines for Transport Layer Security (TLS)").  These are available only in Dutch at
+The Dutch National Cyber Security Centre has published guidance on "ICT-beveiligingsrichtlijnen voor Transport Layer Security (TLS)" ("IT Security Guidelines for Transport Layer Security (TLS)").  These are available only in Dutch at
 
 https://www.ncsc.nl/dienstverlening/expertise-advies/kennisdeling/whitepapers/ict-beveiligingsrichtlijnen-voor-transport-layer-security-tls.html
 
@@ -46,7 +46,7 @@ http://www.keylength.com/
 
 ## WeakDH/Logjam ##
 
-The WeakDH/Logjam research has thrown into question the safety of some existing practice using DH ciphersuites, especially the use of standardized groups with a prime <=1024 bits.  The authors provided detailed guidance, including ciphersuite lists, at
+The WeakDH/Logjam research has thrown into question the safety of some existing practice using DH ciphersuites, especially the use of standardized groups with a prime ≤ 1024 bits.  The authors provided detailed guidance, including ciphersuite lists, at
 
 https://weakdh.org/sysadmin.html
 
@@ -71,6 +71,12 @@ https://docs.aws.amazon.com/ElasticLoadBalancing/latest/DeveloperGuide/elb-secur
 The 18F site (https://18f.gsa.gov/) is using 
 
 `ssl_ciphers 'kEECDH+ECDSA+AES128 kEECDH+ECDSA+AES256 kEECDH+AES128 kEECDH+AES256 kEDH+AES128 kEDH+AES256 DES-CBC3-SHA +SHA !aNULL !eNULL !LOW !MD5 !EXP !DSS !PSK !SRP !kECDH !CAMELLIA !RC4 !SEED';`
+
+### Duraconf ###
+
+The Duraconf project collects particular configuration files, with an apparent focus on avoiding the use of obsolete symmetric ciphers and hash functions, and favoring forward secrecy while not requiring it.
+
+https://github.com/ioerror/duraconf
 
 ## Site scanning or rating tools ##
 
