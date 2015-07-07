@@ -1,0 +1,26 @@
+# Links
+
+## Guides
+
+- General installation guide: https://coolaj86.com/articles/lets-encrypt-on-raspberry-pi/
+- [HAProxy](http://www.haproxy.org/) DVSNI challenge (port 443) forwarding: https://coolaj86.com/articles/lets-encrypt-with-haproxy/
+
+## Other Let's Encrypt / ACME clients:
+
+### Python
+- https://github.com/diafygi/letsencrypt-nosudo ([all features currently supported in the official client](https://github.com/diafygi/letsencrypt-nosudo/issues/5))
+
+### Go
+- https://github.com/xenolf/lego
+
+### PHP
+
+- https://github.com/letsencrypt/letsencrypt/issues/511
+- https://github.com/letsencrypt/letsencrypt/issues/16
+
+## Projects integrating with Let's Encrypt:
+- https://caddyserver.com/
+- http://www.own-mailbox.com/
+
+## Other
+- https://freedns.afraid.org (free domains for testing purposes)
