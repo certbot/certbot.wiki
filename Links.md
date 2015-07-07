@@ -21,6 +21,7 @@ Official documentation: https://letsencrypt.readthedocs.org.
 # Projects integrating with Let's Encrypt:
 - https://caddyserver.com/
 - http://www.own-mailbox.com/
+- https://daplie.com/walnut
 
 # Other
 - https://freedns.afraid.org (free domains for testing purposes)
