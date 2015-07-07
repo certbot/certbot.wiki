@@ -1,4 +1,4 @@
-Official documentation: http://letsencrypt.readthedocs.org.
+Official documentation: https://letsencrypt.readthedocs.org.
 
 # Guides
 
