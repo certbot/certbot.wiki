@@ -1,4 +1,4 @@
-# Welcome to the lets-encrypt-preview wiki!
+# Welcome to the letsencrypt wiki!
 
 ## Getting Started!
 
