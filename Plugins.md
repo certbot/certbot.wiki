@@ -1,8 +1,8 @@
-# Official plugins
+## Official
 
 Officially supported plugins can be found at https://letsencrypt.readthedocs.org/en/latest/plugins.html.
 
-# Community plugins
+## Community
 
 This list is maintained by the community and you are very welcome to update it! Please refer to the documentation if you would like to learn how to create a new plugin.
 
