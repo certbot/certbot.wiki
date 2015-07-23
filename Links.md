@@ -23,6 +23,7 @@
 - https://caddyserver.com/
 - http://www.own-mailbox.com/
 - https://daplie.com/walnut
+- https://cloudfleet.io/
 
 ## Other
 - https://freedns.afraid.org (free domains for testing purposes)
