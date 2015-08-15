@@ -19,6 +19,9 @@
 - https://github.com/letsencrypt/letsencrypt/issues/511
 - https://github.com/letsencrypt/letsencrypt/issues/16
 
+### Ruby
+- https://github.com/unixcharles/acme-client
+
 ## Projects integrating with Let's Encrypt:
 - https://caddyserver.com/
 - http://www.own-mailbox.com/
