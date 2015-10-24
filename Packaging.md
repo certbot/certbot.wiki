@@ -20,9 +20,9 @@ Other notes:
 
 ## Already ongoing efforts
 
-### Debian
+### Debian (and its derivatives, including Ubuntu)
 
-https://github.com/letsencrypt/letsencrypt-debian
+https://alioth.debian.org/projects/letsencrypt/
 
 ### Arch
 
