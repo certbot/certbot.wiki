@@ -12,6 +12,8 @@ Other notes:
 
 2. `letsencrypt-renewer` should be added to crontab.
 
+3. `letsencrypt.client` provides developer API so it should be possible to `import letsencrypt.client` when the package is installed (`letsencrypt` vs `python-letsencrypt` debate for Debian)
+
 ## Already ongoing efforts
 
 ### Debian
