@@ -16,7 +16,7 @@ Other notes:
 
 4. `jws` is an internal script for `acme` module and it doesn't have to be packaged - it's mostly for debugging: you can use it as `echo foo | jws sign | jws verify`.
 
-5. We currently version as `0.0.0.devYYYYMMDD`, and will change to `0.1.0` -> `0.2.0dev` for developement in `master` -> `0.2.0` (only temporarily in `master`) -> ...
+5. We currently version as `0.0.0.devYYYYMMDD`, and will change at GA time to `0.1.0` -> `0.2.0dev` for developement in `master` -> `0.2.0` (only temporarily in `master`) -> ...
 
 ## Already ongoing efforts
 
