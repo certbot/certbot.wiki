@@ -10,7 +10,7 @@ Other notes:
 
 1. Do not package `letsencrypt-compatibility-test` - it's only used internally.
 
-2. `letsencrypt-renewer` should be added to crontab.
+2. `letsencrypt-renewer` should be added to crontab... but it currently doesn't work well
 
 3. `letsencrypt.client` provides developer API so it should be possible to `import letsencrypt.client` when the package is installed (`letsencrypt` vs `python-letsencrypt` debate for Debian).
 
