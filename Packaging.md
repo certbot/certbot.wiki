@@ -1,4 +1,6 @@
-We release packages as tarballs uploaded to PyPI. Please use them instead of `master`!
+## Releases
+
+We release packages as uploaded to PyPI (wheels and source tarballs).
 
 - https://pypi.python.org/pypi/acme
 - https://pypi.python.org/pypi/letsencrypt
@@ -6,7 +8,20 @@ We release packages as tarballs uploaded to PyPI. Please use them instead of `ma
 - https://pypi.python.org/pypi/letsencrypt-nginx
 - https://pypi.python.org/pypi/letshelp-letsencrypt
 
-Other notes:
+The following scripts are used in the process:
+
+- https://github.com/letsencrypt/letsencrypt/blob/master/tools/dev-release.sh
+- https://gist.github.com/kuba/b9a3a2ca3bd35b8368ef
+
+We currently version as `0.0.0.devYYYYMMDD`, and will change at GA time to the following scheme:
+- `0.1.0`
+- `0.2.0dev` for developement in `master`
+- `0.2.0` (only temporarily in `master`)
+- ...
+
+## Notes for package maintainers
+
+0. Please use our releases, not `master`!
 
 1. Do not package `letsencrypt-compatibility-test` - it's only used internally.
 
@@ -15,8 +30,6 @@ Other notes:
 3. `letsencrypt.client` provides developer API so it should be possible to `import letsencrypt.client` when the package is installed (`letsencrypt` vs `python-letsencrypt` debate for Debian).
 
 4. `jws` is an internal script for `acme` module and it doesn't have to be packaged - it's mostly for debugging: you can use it as `echo foo | jws sign | jws verify`.
-
-5. We currently version as `0.0.0.devYYYYMMDD`, and will change at GA time to `0.1.0` -> `0.2.0dev` for developement in `master` -> `0.2.0` (only temporarily in `master`) -> ...
 
 ## Already ongoing efforts
 
