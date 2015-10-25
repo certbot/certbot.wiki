@@ -1,6 +1,6 @@
 ## Official
 
-Officially supported plugins can be found at https://letsencrypt.readthedocs.org/en/latest/plugins.html.
+Officially supported plugins can be found at https://letsencrypt.readthedocs.org/en/latest/using.html#plugins.
 
 ## Community
 
