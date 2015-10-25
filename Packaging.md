@@ -1,6 +1,6 @@
 ## Releases
 
-We release packages as uploaded to PyPI (wheels and source tarballs).
+We release packages and upload them to PyPI (wheels and source tarballs).
 
 - https://pypi.python.org/pypi/acme
 - https://pypi.python.org/pypi/letsencrypt
