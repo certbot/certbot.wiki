@@ -57,3 +57,8 @@ https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=203405
 ### Fedora
 
 https://bugzilla.redhat.com/show_bug.cgi?id=1215478
+
+### OpenBSD
+
+- https://github.com/letsencrypt/letsencrypt/pull/1175
+- https://github.com/letsencrypt/letsencrypt/issues/1174
