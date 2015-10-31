@@ -8,4 +8,5 @@ This list is maintained by the community and you are very welcome to update it! 
 
 Plugin | Authenticator | Installer | Comments
 --- | :---: | :---: | ---
-https://github.com/e00E/lets-encrypt-icecast | ❌ | [Icecast 2](http://icecast.org/) | Up to date with `master`. Not packaged, not using entry point system. Python 2 only.
+https://github.com/plesk/letsencrypt-plesk | Y | Y | Not yet on PyPI.
+https://github.com/e00E/lets-encrypt-icecast | ❌ | [Icecast 2](http://icecast.org/) | Not yet on PyPI.
