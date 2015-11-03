@@ -6,7 +6,6 @@
 
 ## Developers
 
-1. Integration tests randomly fail with connection errors. This is a
+1. Integration tests randomly fail with connection errors or account creation errors. This is a
    problem in the Boulder ACME server. We've reported the bug to the
    Boulder team: [boulder#756](https://github.com/letsencrypt/boulder/issues/756).
-2. Incredibly rarely, integration tests fail with `Error: serverInternal :: The server experienced an internal error :: Error creating new registration`. This is a [known bug in Boulder](https://github.com/letsencrypt/boulder/issues/756).
