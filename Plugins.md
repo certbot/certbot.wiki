@@ -10,3 +10,4 @@ Plugin | Authenticator | Installer | Comments
 --- | :---: | :---: | ---
 https://github.com/plesk/letsencrypt-plesk | Y | Y | Not yet on PyPI.
 https://github.com/e00E/lets-encrypt-icecast | ❌ | [Icecast 2](http://icecast.org/) | Not yet on PyPI.
+http://git.sesse.net/?p=letsencrypt-varnish-plugin | Y | N | Not on PyPI.
