@@ -19,6 +19,8 @@ We currently version as `0.0.0.devYYYYMMDD`, and will change at GA time to the f
 - `0.2.0` (only temporarily in `master`)
 - ...
 
+Tracking issue for non-dev release scripts: https://github.com/letsencrypt/letsencrypt/issues/1185
+
 ## Notes for package maintainers
 
 0. Please use our releases, not `master`!
