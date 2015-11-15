@@ -44,10 +44,10 @@ https://alioth.debian.org/projects/letsencrypt/
 ### Arch
 
 From PyPI:
-- https://aur.archlinux.org/packages/python2-acme
-- https://aur.archlinux.org/packages/letsencrypt
-- https://aur.archlinux.org/packages/letsencrypt-apache
-- https://aur.archlinux.org/packages/letsencrypt-nginx
+- https://www.archlinux.org/packages/community/any/python2-acme
+- https://www.archlinux.org/packages/community/any/letsencrypt
+- https://www.archlinux.org/packages/community/any/letsencrypt-apache
+- https://www.archlinux.org/packages/community/any/letsencrypt-nginx
 
 From `master`: https://aur.archlinux.org/packages/letsencrypt-git
 
