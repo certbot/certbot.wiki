@@ -48,6 +48,7 @@ From PyPI:
 - https://www.archlinux.org/packages/community/any/letsencrypt
 - https://www.archlinux.org/packages/community/any/letsencrypt-apache
 - https://www.archlinux.org/packages/community/any/letsencrypt-nginx
+- https://www.archlinux.org/packages/community/any/letshelp-letsencrypt
 
 From `master`: https://aur.archlinux.org/packages/letsencrypt-git
 
