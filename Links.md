@@ -9,6 +9,7 @@
 ## Other Let's Encrypt / ACME clients:
 
 ### Python
+- https://github.com/kuba/simp_le
 - https://github.com/diafygi/letsencrypt-nosudo ([all features currently supported in the official client](https://github.com/diafygi/letsencrypt-nosudo/issues/5))
 - https://github.com/mail-in-a-box/letsencrypt_simpleclient
 
