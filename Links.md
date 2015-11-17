@@ -20,6 +20,7 @@
 
 - https://github.com/letsencrypt/letsencrypt/issues/511
 - https://github.com/letsencrypt/letsencrypt/issues/16
+- https://github.com/kelunik/aerys-acme
 
 ### Ruby
 - https://github.com/unixcharles/acme-client
