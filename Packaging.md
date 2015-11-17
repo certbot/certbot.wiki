@@ -63,5 +63,6 @@ https://bugzilla.redhat.com/show_bug.cgi?id=1215478
 
 ### OpenBSD
 
+- http://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/security/letsencrypt/
 - https://github.com/letsencrypt/letsencrypt/pull/1175
 - https://github.com/letsencrypt/letsencrypt/issues/1174
