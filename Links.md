@@ -8,10 +8,14 @@
 
 ## Other Let's Encrypt / ACME clients:
 
+### Browser
+- https://gethttpsforfree.com
+
 ### Python
 - https://github.com/kuba/simp_le
 - https://github.com/diafygi/letsencrypt-nosudo ([all features currently supported in the official client](https://github.com/diafygi/letsencrypt-nosudo/issues/5))
 - https://github.com/mail-in-a-box/letsencrypt_simpleclient
+- https://github.com/diafygi/acme-tiny (less than 200 lines of code)
 
 ### Go
 - https://github.com/xenolf/lego
