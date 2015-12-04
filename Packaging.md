@@ -59,7 +59,7 @@ https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=203405
 
 ### Fedora
 
-https://bugzilla.redhat.com/show_bug.cgi?id=1215478
+https://bugzilla.redhat.com/show_bug.cgi?id=1287193
 
 ### OpenBSD
 
