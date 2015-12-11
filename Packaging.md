@@ -58,8 +58,11 @@ https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=203405
 
 
 ### Fedora
+In Fedora 23+.
 
-https://bugzilla.redhat.com/show_bug.cgi?id=1287193
+- https://admin.fedoraproject.org/pkgdb/package/letsencrypt/
+- https://admin.fedoraproject.org/pkgdb/package/python-acme/
+- https://bugzilla.redhat.com/show_bug.cgi?id=1287193 (review request, closed)
 
 ### OpenBSD
 
