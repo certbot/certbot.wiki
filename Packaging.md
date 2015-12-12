@@ -69,3 +69,6 @@ In Fedora 23+.
 - http://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/security/letsencrypt/
 - https://github.com/letsencrypt/letsencrypt/pull/1175
 - https://github.com/letsencrypt/letsencrypt/issues/1174
+
+### GNU Guix
+- http://hydra.gnu.org/job/gnu/master/letsencrypt-0.1.0.x86_64-linux
