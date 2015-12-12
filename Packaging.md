@@ -72,3 +72,4 @@ In Fedora 23+.
 
 ### GNU Guix
 - http://hydra.gnu.org/job/gnu/master/letsencrypt-0.1.0.x86_64-linux
+- http://git.savannah.gnu.org/cgit/guix.git/commit/?id=9fd0838b
