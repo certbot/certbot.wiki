@@ -8,8 +8,8 @@ This list is maintained by the community and you are very welcome to update it! 
 
 Plugin | Authenticator | Installer | Comments
 --- | :---: | :---: | ---
-https://github.com/plesk/letsencrypt-plesk | Y | Y | Not on PyPI.
-https://github.com/e00E/lets-encrypt-icecast | N | [Icecast 2](http://icecast.org/) | Not yet on PyPI.
+https://github.com/plesk/letsencrypt-plesk | Y | Y | [plesk extension](https://ext.plesk.com/packages/f6847e61-33a7-4104-8dc9-d26a0183a8dd-letsencrypt)
+https://github.com/e00E/lets-encrypt-icecast | N | Y | [Icecast 2](http://icecast.org/). Not yet on PyPI.
 http://git.sesse.net/?p=letsencrypt-varnish-plugin | Y | N | Not on PyPI.
 https://github.com/marcan/letsencrypt-external | Y | N | Allows arbitrary shell command. Not on PyPI
 https://github.com/dlapiduz/letsencrypt-s3front | Y | Y | `pip install letsencrypt-s3front`
