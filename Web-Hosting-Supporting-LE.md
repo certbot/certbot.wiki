@@ -1,0 +1,52 @@
+#List of Web Hosting Providers
+Moved from forums: https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/
+
+_This is a community maintained list and does not guarantee implementation._ 
+
+Links of sources are included.
+
+
+## Done:
+
+* Online.net ->https://community.letsencrypt.org/t/shared-hosting/384/11
+* Dreamhost.com ->https://twitter.com/DreamHostCare/status/656558913056342017
+* PulseHeberg.com ->https://community.letsencrypt.org/t/shared-hosting/384/16
+* Uberspace.de ->https://blog.uberspace.de/lets-encrypt-rollt-an/
+* Mydevil.net ->https://wiki.mydevil.net/Let's_Encrypt
+* Cyon.ch->https://www.cyon.ch/blog/Lets-Encrypt-ist-da-Kostenlose-SSL-Zertifikate-fuer-alle
+* Schokokeks.org->https://community.letsencrypt.org/t/web-hosting-who-support-letsencrypt-org/6920/12
+* Pressjitsu.com->https://pressjitsu.com/blog/ssl-wordpress-letsencrypt/
+* Novatrend.ch->https://community.letsencrypt.org/t/web-hosting-who-support-letsencrypt-org/6920/18
+* Openminds.be->https://community.letsencrypt.org/t/web-hosting-who-support-letsencrypt-org/6920/22
+* Planethoster.net->https://forums.planethoster.net/threads/exclusive-free-ssl-to-all-our-customers.4731/#post-17876
+* Amazili-communication.com->https://amazili-communication.com/contact-avec-votre-partenaire-en-communication/
+* Ntechit.de->https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/35
+
+***
+
+
+## Planned:
+
+
+***
+
+
+## Waiting/Delayed
+
+* Ventraip.com.au & Zuver.net.au ->https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/36
+
+***
+
+
+## Unconfirmed:
+
+* Hostgator.com (no response via feedback email or tweeting to them directly)
+* Godaddy.com (no response via feedback email or tweeting to them directly)
+
+----------
+
+## No Planned Support:
+
+* Namecheap.com ->https://gist.github.com/stopspazzing/c871f935771f14933c63
+* Hostinger.com (no plans to support LE)
+* Inmotionhosting.com ->https://twitter.com/inmotionhosting/status/678085107891240960
