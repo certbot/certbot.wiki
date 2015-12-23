@@ -8,11 +8,11 @@ Links of sources are included.
 
 ## Done:
 
-* Online.net ->https://community.letsencrypt.org/t/shared-hosting/384/11
-* Dreamhost.com ->https://twitter.com/DreamHostCare/status/656558913056342017
-* PulseHeberg.com ->https://community.letsencrypt.org/t/shared-hosting/384/16
-* Uberspace.de ->https://blog.uberspace.de/lets-encrypt-rollt-an/
-* Mydevil.net ->https://wiki.mydevil.net/Let's_Encrypt
+* Online.net->https://community.letsencrypt.org/t/shared-hosting/384/11
+* Dreamhost.com->https://twitter.com/DreamHostCare/status/656558913056342017
+* PulseHeberg.com->https://community.letsencrypt.org/t/shared-hosting/384/16
+* Uberspace.de->https://blog.uberspace.de/lets-encrypt-rollt-an/
+* Mydevil.net->https://wiki.mydevil.net/Let's_Encrypt
 * Cyon.ch->https://www.cyon.ch/blog/Lets-Encrypt-ist-da-Kostenlose-SSL-Zertifikate-fuer-alle
 * Schokokeks.org->https://community.letsencrypt.org/t/web-hosting-who-support-letsencrypt-org/6920/12
 * Pressjitsu.com->https://pressjitsu.com/blog/ssl-wordpress-letsencrypt/
@@ -28,6 +28,7 @@ Links of sources are included.
 
 ## Planned:
 
+* SiteGround.com->https://twitter.com/SiteGround/status/679485011763003392
 
 ***
 
