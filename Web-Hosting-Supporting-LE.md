@@ -23,7 +23,7 @@ Links of sources are included.
 * Ntechit.de->https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/35
 * ElbiaHosting.sk->https://www.facebook.com/elbiahosting/photos/a.591086047574269.148637.556646721018202/1221680761181458/?type=1&theater
 * KeyCDN->https://www.keycdn.com/blog/free-ssl-certificates/?utm_source=keycdn&utm_medium=banner&utm_campaign=letsencrypt-main 
-*Progreso.pl->https://progreso.pl/o_nas/newsroom/#news_78
+* Progreso.pl->https://progreso.pl/o_nas/newsroom/#news_78
 
 ***
 
