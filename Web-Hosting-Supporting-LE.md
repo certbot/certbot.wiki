@@ -14,7 +14,7 @@ Links of sources are included.
 * Uberspace.de->https://blog.uberspace.de/lets-encrypt-rollt-an/
 * Mydevil.net->https://wiki.mydevil.net/Let's_Encrypt
 * Cyon.ch->https://www.cyon.ch/blog/Lets-Encrypt-ist-da-Kostenlose-SSL-Zertifikate-fuer-alle
-* Schokokeks.org->https://community.letsencrypt.org/t/web-hosting-who-support-letsencrypt-org/6920/12
+* Schokokeks.org->https://schokokeks.org/blog/https-f-r-alle-mit-lets-encrypt
 * Pressjitsu.com->https://pressjitsu.com/blog/ssl-wordpress-letsencrypt/
 * Novatrend.ch->https://community.letsencrypt.org/t/web-hosting-who-support-letsencrypt-org/6920/18
 * Openminds.be->https://community.letsencrypt.org/t/web-hosting-who-support-letsencrypt-org/6920/22
