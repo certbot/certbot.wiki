@@ -21,8 +21,8 @@ Links of sources are included.
 * Planethoster.net->https://forums.planethoster.net/threads/exclusive-free-ssl-to-all-our-customers.4731/#post-17876
 * Amazili-communication.com->https://amazili-communication.com/contact-avec-votre-partenaire-en-communication/
 * Ntechit.de->https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/35
-* ElbiaHosting.sk->https://www.facebook.com/elbiahosting/photos/a.591086047574269.148637.556646721018202/1221680761181458/?type=1&theater
-* KeyCDN->https://www.keycdn.com/blog/free-ssl-certificates/?utm_source=keycdn&utm_medium=banner&utm_campaign=letsencrypt-main 
+* ElbiaHosting.sk->https://www.facebook.com/elbiahosting/photos/a.591086047574269.148637.556646721018202/1221680761181458/
+* KeyCDN->https://www.keycdn.com/blog/free-ssl-certificates/
 * Progreso.pl->https://progreso.pl/o_nas/newsroom/#news_78
 
 ***
