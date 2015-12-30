@@ -24,6 +24,7 @@ Links of sources are included.
 * ElbiaHosting.sk->https://www.facebook.com/elbiahosting/photos/a.591086047574269.148637.556646721018202/1221680761181458/
 * KeyCDN->https://www.keycdn.com/blog/free-ssl-certificates/
 * Progreso.pl->https://progreso.pl/o_nas/newsroom/#news_78
+* Configbox->https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/48
 
 ***
 
