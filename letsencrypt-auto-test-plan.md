@@ -29,5 +29,5 @@ Please help us test it by doing this:
     letsencrypt 0.1.22
     ```
 4. For bonus points, run the same (now self-updated) command a second time (`./letsencrypt-auto --version`), and confirm that it gets straight to the version-number-printing, without installing anything.
-5. Report your results in #letsencrypt-dev with your results (or message ErikRose if there are conversations in there you don't want to interrupt). Thank you! :-D
+5. Report your results by replying to the thread at https://community.letsencrypt.org/t/help-test-the-new-letsencrypt-auto-script/8544. Thank you! :-D
 6. This experimental test-only version of letsencrypt-auto will start an entirely new Python virtualenv. After you're done running the test scenario, you should delete this version of letsencrypt-auto; it will never upgrade any further in the future. You can delete the dir containing the virtualenv, too: ~/.local/share-test.
