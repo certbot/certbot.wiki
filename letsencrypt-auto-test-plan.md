@@ -1,12 +1,12 @@
-Here's a quick test plan for the new letsencrypt-auto, targeted for 0.2.0. It's a speed, security, and usability gain over the old one. This new installer script...
+We're targeting a big refresh of the letsencrypt-auto script for an upcoming release. This new installer script...
 
 * Removes our dependency on git
 * Provides a signature-vouched upgrade mechanism for the install script itself
-* Verifies Python packages with sha256
-* Avoids unnecessarily redoing installation work
+* Verifies Python packages with sha256 and pins them to prevent regressions
+* Improves performance by avoiding unnecessary installation work
 * Makes many other fixes
 
-Help us test it by doing this:
+Please help us test it by doing this:
 
 1. Download [the experimental `letsencrypt-auto`](https://raw.githubusercontent.com/erikrose/letsencrypt/letsencrypt-auto-release-testing-0.1.21/letsencrypt_auto/letsencrypt-auto), and save it to an executable file. (`chmod a+x letsencrypt-auto`)
 2. Run `./letsencrypt-auto --version`. (If you're on a Mac or other experimental platform, run `./letsencrypt-auto --debug --version`)
