@@ -10,7 +10,7 @@ Please help us test it by doing this:
 
 1. Download [the experimental `letsencrypt-auto`](https://raw.githubusercontent.com/erikrose/letsencrypt/letsencrypt-auto-release-testing-0.1.21/letsencrypt_auto/letsencrypt-auto), and save it to an executable file. (`chmod a+x letsencrypt-auto`)
 2. Run `./letsencrypt-auto --version`. (If you're on a Mac or other experimental platform, run `./letsencrypt-auto --debug --version`)
-3. You should see it upgrade letsencrypt-auto, then install the letsencrypt Python packages, then finally actually run `letsencrypt --version`. It should look like this:
+3. You should see it upgrade letsencrypt-auto, then install the letsencrypt Python packages, then finally actually run letsencrypt and print its version. It should look like this:
 
     ```
     % ./letsencrypt-auto --debug --version
