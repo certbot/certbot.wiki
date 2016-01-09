@@ -27,6 +27,7 @@ Links of sources are included.
 * Configbox->https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/48
 * NodeChef->https://www.nodechef.com
 * Linode (doesn't offer shared hosting)->https://www.linode.com
+* blueboard.cz->https://blog.blueboard.cz/ssl-certifikaty-pro-vsechny-klienty-zdarma/
 
 ***
 
