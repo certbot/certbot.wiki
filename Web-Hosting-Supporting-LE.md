@@ -28,6 +28,7 @@ Links of sources are included.
 * NodeChef->https://www.nodechef.com
 * Linode (doesn't offer shared hosting)->https://www.linode.com
 * blueboard.cz->https://blog.blueboard.cz/ssl-certifikaty-pro-vsechny-klienty-zdarma/
+* Infomaniak->https://news.infomaniak.com/en/certificats-ssl-gratuits-chez-infomaniak/
 
 ***
 
