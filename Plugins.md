@@ -14,3 +14,4 @@ http://git.sesse.net/?p=letsencrypt-varnish-plugin | Y | N | Not on PyPI.
 https://github.com/marcan/letsencrypt-external | Y | N | Allows arbitrary shell command. Not on PyPI
 https://github.com/dlapiduz/letsencrypt-s3front | Y | Y | `pip install letsencrypt-s3front`
 https://github.com/kharkevich/letsencrypt-pritunl | N | Y | [pritunl plugin](https://github.com/pritunl/pritunl). `pip install letsencrypt-pritunl`.
+https://github.com/Gandi/letsencrypt-gandi | N | Y | [Gandi plugin](https://www.gandi.net). Support for Simplehosting platform.
