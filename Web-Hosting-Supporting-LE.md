@@ -29,6 +29,7 @@ Links of sources are included.
 * Linode (doesn't offer shared hosting)->https://www.linode.com
 * blueboard.cz->https://blog.blueboard.cz/ssl-certifikaty-pro-vsechny-klienty-zdarma/
 * Infomaniak->https://news.infomaniak.com/en/certificats-ssl-gratuits-chez-infomaniak/
+* Gandi->https://www.gandi.net/news/en/2016-01-12/6677-free_tlsssl_certificates_with_lets_encrypt_and_gandi/
 
 ***
 
