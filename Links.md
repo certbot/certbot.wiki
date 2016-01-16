@@ -5,6 +5,7 @@
 
 - General installation guide: https://coolaj86.com/articles/lets-encrypt-on-raspberry-pi/
 - [HAProxy](http://www.haproxy.org/) DVSNI challenge (port 443) forwarding: https://coolaj86.com/articles/lets-encrypt-with-haproxy/
+- [HAProxy ACME validation plugin](https://github.com/janeczku/haproxy-acme-validation-plugin) Adds support for Let's Encrypt client's 'webroot' method to HAProxy
 
 ## Other Let's Encrypt / ACME clients:
 
