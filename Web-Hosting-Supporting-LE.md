@@ -8,6 +8,7 @@ Links of sources are included.
 
 ## Done:
 
+* [HostM.com](https://www.hostm.com) -> https://www.hostm.com/free-ssl-certificates
 * Online.net->https://community.letsencrypt.org/t/shared-hosting/384/11
 * Dreamhost.com->https://twitter.com/DreamHostCare/status/656558913056342017
 * PulseHeberg.com->https://community.letsencrypt.org/t/shared-hosting/384/16
