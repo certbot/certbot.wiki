@@ -31,6 +31,8 @@ Links of sources are included.
 * [MonsterMegs](https://www.monstermegs.com)-> https://blog.monstermegs.com/free-lets-encrypt-ssl-certificates/
 * [hostNET.de](https://www.hostnet.de) -> https://www.hostnet.de/faq/wie-kann-ich-letsencrypt-nutzen.html
 * [Tiger Technologies](https://www.tigertech.net/) -> https://blog.tigertech.net/posts/lets-encrypt/ 
+* [Deep.ch](http://deep.ch/)->https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/51
+* [Thisistap](https://thisistap.com/)->https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/52
 * [HostM.com](https://www.hostm.com) -> https://www.hostm.com/free-ssl-certificates
 
 ***
@@ -39,7 +41,6 @@ Links of sources are included.
 ## Planned:
 
 * [SiteGround.com](https://www.siteground.com/)->https://twitter.com/SiteGround/status/679485011763003392
-* [Deep.ch](http://deep.ch/)
 * [Hosting90.cz](https://www.hosting90.cz/)->https://twitter.com/hosting90/status/685395297263026176
 
 ***
