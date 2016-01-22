@@ -51,6 +51,7 @@ Links of sources are included.
 ## Waiting/Delayed
 
 * [Ventraip.com.au](https://ventraip.com.au/) & [Zuver.net.au](https://zuver.net.au/) ->https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/36
+* [all-inkl.com](http://all-inkl.com) Implementation is in preparation, but will not go live before LE does not leave beta ->https://notizblog.tripax.de/2016/01/letsencrypt-funktioniert-derzeit-bei-all-inkl-com-nicht-mehr-frohes-neues-jahr/ (in German)
 
 ***
 
