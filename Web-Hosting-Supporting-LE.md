@@ -34,6 +34,8 @@ Links of sources are included.
 * [Deep.ch](http://deep.ch/)->https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/51
 * [Thisistap](https://thisistap.com/)->https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/52
 * [HostM.com](https://www.hostm.com) -> https://www.hostm.com/free-ssl-certificates
+* [Buyshared.net](http://buyshared.net/)->https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/57
+* [Eidolonhost.com](https://eidolonhost.com)->https://eidolonhost.com/forums/index.php/topic,2.0.html
 
 ***
 
