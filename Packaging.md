@@ -37,9 +37,7 @@ Tracking issue for non-dev release scripts: https://github.com/letsencrypt/letse
 
 ## Already ongoing efforts
 
-### Debian (and its derivatives, including Ubuntu)
 
-https://alioth.debian.org/projects/letsencrypt/
 
 ### Arch
 
@@ -52,10 +50,9 @@ From PyPI:
 
 From `master`: https://aur.archlinux.org/packages/letsencrypt-git
 
-### FreeBSD
+### Debian (and its derivatives, including Ubuntu)
 
-https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=203405
-
+https://alioth.debian.org/projects/letsencrypt/
 
 ### Fedora
 In Fedora 23+.
@@ -64,12 +61,16 @@ In Fedora 23+.
 - https://admin.fedoraproject.org/pkgdb/package/python-acme/
 - https://bugzilla.redhat.com/show_bug.cgi?id=1287193 (review request, closed)
 
+### FreeBSD
+
+https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=203405
+
+### GNU Guix
+- http://hydra.gnu.org/job/gnu/master/letsencrypt-0.1.0.x86_64-linux
+- http://git.savannah.gnu.org/cgit/guix.git/commit/?id=9fd0838b
+
 ### OpenBSD
 
 - http://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/security/letsencrypt/
 - https://github.com/letsencrypt/letsencrypt/pull/1175
 - https://github.com/letsencrypt/letsencrypt/issues/1174
-
-### GNU Guix
-- http://hydra.gnu.org/job/gnu/master/letsencrypt-0.1.0.x86_64-linux
-- http://git.savannah.gnu.org/cgit/guix.git/commit/?id=9fd0838b
