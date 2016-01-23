@@ -46,7 +46,7 @@ _This is a community maintained list and does not guarantee implementation._
 
 ## Waiting/Delayed
 
-* [all-inkl.com](http://all-inkl.com) Implementation is in preparation, but will not go live before LE does not leave beta  ([Source](https://notizblog.tripax.de/2016/01/letsencrypt-funktioniert-derzeit-bei-all-inkl-com-nicht-mehr-frohes-neues-jahr/ (in German)))
+* [all-inkl.com](http://all-inkl.com) Implementation is in preparation, but will not go live before LE does not leave beta  ([Source (in german)](https://notizblog.tripax.de/2016/01/letsencrypt-funktioniert-derzeit-bei-all-inkl-com-nicht-mehr-frohes-neues-jahr/))
 * [Ventraip.com.au](https://ventraip.com.au/) & [Zuver.net.au](https://zuver.net.au/)  ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/36))
 
 ***
