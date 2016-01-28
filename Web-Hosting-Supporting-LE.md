@@ -64,6 +64,7 @@ _This is a community maintained list and does not guarantee implementation._
 ## No Planned Support:
 
 * Amazili-communication (Not a hosting company)
+* GeekGhost ([Source](https://twitter.com/GeekGhostLLC/status/691023491689271301))
 * Hostinger.com (no plans to support LE)
 * Inmotionhosting.com  ([Source](https://twitter.com/inmotionhosting/status/678085107891240960))
 * Linode (doesn't offer shared hosting)
