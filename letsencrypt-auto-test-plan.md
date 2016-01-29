@@ -8,7 +8,7 @@ The new letsencrypt-auto script is hidden away in a corner of the 0.3.0 release.
 
 Please help us test it by doing this:
 
-1. Download [the new `letsencrypt-auto`](https://raw.githubusercontent.com/letsencrypt/letsencrypt/master/letsencrypt-auto-source/letsencrypt-auto), and save it to an executable file. (`chmod a+x letsencrypt-auto`)
+1. Download [the new `letsencrypt-auto`](https://github.com/letsencrypt/letsencrypt/blob/v0.3.0/letsencrypt-auto-source/letsencrypt-auto), and save it to an executable file. (`chmod a+x letsencrypt-auto`)
 2. Run `./letsencrypt-auto --version`. (If you're on a Mac or other experimental platform, run `./letsencrypt-auto --debug --version`)
 3. You should see it upgrade letsencrypt-auto, then install the letsencrypt Python packages, then finally actually run letsencrypt and print its version. It should look like this:
 
