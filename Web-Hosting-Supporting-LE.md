@@ -32,6 +32,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Thisistap](https://thisistap.com/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/52))
 * [Tiger Technologies](https://www.tigertech.net/)  ([Source]( https://blog.tigertech.net/posts/lets-encrypt/ ))
 * [Uberspace.de](https://uberspace.de/) ([Source](https://blog.uberspace.de/lets-encrypt-rollt-an/))
+* NodeChef (Dedicated hosting for Node.js apps.) ([Source](https://nodechef.com/pricing/))
 
 ***
 
@@ -69,7 +70,7 @@ _This is a community maintained list and does not guarantee implementation._
 * Inmotionhosting.com  ([Source](https://twitter.com/inmotionhosting/status/678085107891240960))
 * Linode (doesn't offer shared hosting)
 * Namecheap.com ([Source](https://gist.github.com/stopspazzing/c871f935771f14933c63))
-* NodeChef (Not shared hosting, but meteor app hosting only.)
+
 
 ## Remarks
 Moved from [forums](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/).
