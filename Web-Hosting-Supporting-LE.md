@@ -59,7 +59,6 @@ _This is a community maintained list and does not guarantee implementation._
 ## Unconfirmed:
 
 * Godaddy.com (no response via feedback email or tweeting to them directly)
-* Hostgator.com (no response via feedback email or tweeting to them directly)
 
 ----------
 
