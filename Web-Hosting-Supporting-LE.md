@@ -19,6 +19,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Inertia Networks](https://inertianetworks.com)  ([Source]( https://secure.inertianetworks.com/inetsrv5/plugin/support_manager/knowledgebase/view/7/issuing-let-s-encrypt-ssl-certificates/2/))
 * [Infomaniak](https://infomaniak.com/) ([Source](https://news.infomaniak.com/en/certificats-ssl-gratuits-chez-infomaniak/))
 * [KeyCDN](https://www.keycdn.com) ([Source](https://www.keycdn.com/blog/free-ssl-certificates/))
+* [MilesWeb](https://www.milesweb.com) ([Source]( https://twitter.com/chinmaydingore/status/691988956565495808))
 * [MonsterMegs](https://www.monstermegs.com) ([Source]( https://blog.monstermegs.com/free-lets-encrypt-ssl-certificates/))
 * [Mydevil.net](https://www.mydevil.net/) ([Source](https://wiki.mydevil.net/Let's_Encrypt))
 * [Novatrend.ch](https://www.novatrend.ch/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-letsencrypt-org/6920/18))
