@@ -14,6 +14,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Eidolonhost.com](https://eidolonhost.com) ([Source](https://eidolonhost.com/forums/index.php/topic,2.0.html))
 * [ElbiaHosting.sk](http://www.elbiahosting.sk/) ([Source](https://www.facebook.com/elbiahosting/photos/a.591086047574269.148637.556646721018202/1221680761181458/))
 * [Gandi](https://www.gandi.net) ([Source](https://www.gandi.net/news/en/2016-01-12/6677-free_tlsssl_certificates_with_lets_encrypt_and_gandi/))
+* [GeekGhost](https://geekghost.net) ([Source](http://geekghost.net/1479-2/))
 * [Host4Geeks](https://host4geeks.com) ([Source](https://host4geeks.com/lets-encrypt-free-ssl-certificates/))
 * [HostM.com](https://www.hostm.com)  ([Source]( https://www.hostm.com/free-ssl-certificates))
 * [hostNET.de](https://www.hostnet.de)  ([Source]( https://www.hostnet.de/faq/wie-kann-ich-letsencrypt-nutzen.html))
@@ -72,7 +73,6 @@ _This is a community maintained list and does not guarantee implementation._
 ## No Planned Support:
 
 * Amazili-communication (Not a hosting company)
-* GeekGhost ([Source](https://twitter.com/GeekGhostLLC/status/691023491689271301))
 * Hostinger.com (no plans to support LE)
 * Inmotionhosting.com  ([Source](https://twitter.com/inmotionhosting/status/678085107891240960))
 * Linode (doesn't offer shared hosting)
