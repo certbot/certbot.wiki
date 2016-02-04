@@ -23,6 +23,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [MilesWeb](https://www.milesweb.com) ([Source]( https://twitter.com/chinmaydingore/status/691988956565495808))
 * [MonsterMegs](https://www.monstermegs.com) ([Source]( https://blog.monstermegs.com/free-lets-encrypt-ssl-certificates/))
 * [Mydevil.net](https://www.mydevil.net/) ([Source](https://wiki.mydevil.net/Let's_Encrypt))
+* [Netcup.de, "Expert" plans] (https://www.netcup.de/) ([Source](www.netcup-news.de/2016/02/04/lets-encrypt-internetprovider-netcup-integriert-kostenlose-ssl-zertifikate-in-webhosting-angebote-2/))
 * [Novatrend.ch](https://www.novatrend.ch/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-letsencrypt-org/6920/18))
 * [Ntechit.de](https://ntechit.de/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/35))
 * [Online.net](https://www.online.net/) ([Source](https://community.letsencrypt.org/t/shared-hosting/384/11))
@@ -53,7 +54,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Ventraip.com.au](https://ventraip.com.au/) & [Zuver.net.au](https://zuver.net.au/)  ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/36))
 * [madRooster.com](http://www.madrooster.com/) ([Source](https://twitter.com/madRooster/status/690670473382871041))
 * [Strato.de] (https://www.strato.de/) Waiting for Let's Encrypt beta to end to evaluate possible adoption for all customers. ([Source *in German*](https://blog.strato.de/verschluesselte-website-bald-standard/))
-* [Hostgator] (https://www.hostgator.com/) Implementation of Let's Encrypt has been relayed internally for further consideration.([Source](https://twitter.com/hgsupport/status/694292490485133313))
+* [Hostgator] (https://www.hostgator.com/) Implementation of Let's Encrypt has been relayed internally for further consideration. ([Source](https://twitter.com/hgsupport/status/694292490485133313))
 
 ***
 
