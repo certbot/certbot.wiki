@@ -45,8 +45,6 @@ _This is a community maintained list and does not guarantee implementation._
 
 * [Hosting90.cz](https://www.hosting90.cz/) ([Source](https://twitter.com/hosting90/status/685395297263026176))
 * [SiteGround.com](https://www.siteground.com/) ([Source](https://twitter.com/SiteGround/status/679485011763003392))
-* [Swsh](https://www.swsh.pw) (Add to this List Forme the CTO Frome Swsh)
-* [Dwe Gruppe](https://www.dwe-gruppe.eu) (Add to this List Forme the CEO Frome Dwe Gruppe)
 
 ***
 
@@ -58,6 +56,8 @@ _This is a community maintained list and does not guarantee implementation._
 * [madRooster.com](http://www.madrooster.com/) ([Source](https://twitter.com/madRooster/status/690670473382871041))
 * [Strato.de] (https://www.strato.de/) Waiting for Let's Encrypt beta to end to evaluate possible adoption for all customers. ([Source *in German*](https://blog.strato.de/verschluesselte-website-bald-standard/))
 * [Hostgator] (https://www.hostgator.com/) Implementation of Let's Encrypt has been relayed internally for further consideration. ([Source](https://twitter.com/hgsupport/status/694292490485133313))
+* [Swsh](https://www.swsh.pw) Implementation is in preparation
+* [Dwe Gruppe](https://www.dwe-gruppe.eu) Implementation is in preparation
 
 ***
 
