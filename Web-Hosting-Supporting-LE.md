@@ -19,6 +19,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Host4Geeks](https://host4geeks.com) ([Source](https://host4geeks.com/lets-encrypt-free-ssl-certificates/))
 * [HostM.com](https://www.hostm.com)  ([Source]( https://www.hostm.com/free-ssl-certificates))
 * [hostNET.de](https://www.hostnet.de)  ([Source]( https://www.hostnet.de/faq/wie-kann-ich-letsencrypt-nutzen.html))
+* [Hosting4Real](http://hosting4real.net/)
 * [Inertia Networks](https://inertianetworks.com)  ([Source]( https://secure.inertianetworks.com/inetsrv5/plugin/support_manager/knowledgebase/view/7/issuing-let-s-encrypt-ssl-certificates/2/))
 * [Infomaniak](https://infomaniak.com/) ([Source](https://news.infomaniak.com/en/certificats-ssl-gratuits-chez-infomaniak/))
 * [KeyCDN](https://www.keycdn.com) ([Source](https://www.keycdn.com/blog/free-ssl-certificates/))
@@ -38,7 +39,6 @@ _This is a community maintained list and does not guarantee implementation._
 * [Thisistap](https://thisistap.com/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/52))
 * [Tiger Technologies](https://www.tigertech.net/)  ([Source]( https://blog.tigertech.net/posts/lets-encrypt/ ))
 * [Uberspace.de](https://uberspace.de/) ([Source](https://blog.uberspace.de/lets-encrypt-rollt-an/))
-* [Hosting4Real](http://hosting4real.net/)
 
 ***
 
