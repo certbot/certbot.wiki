@@ -45,6 +45,8 @@ _This is a community maintained list and does not guarantee implementation._
 
 * [Hosting90.cz](https://www.hosting90.cz/) ([Source](https://twitter.com/hosting90/status/685395297263026176))
 * [SiteGround.com](https://www.siteground.com/) ([Source](https://twitter.com/SiteGround/status/679485011763003392))
+* [Swsh](https://www.swsh.pw)(Add to this List Forme the CTO Frome Swsh)
+* [Dwe Gruppe](https://www.dwe-gruppe.eu)(Add to this List Forme the CEO Frome Dwe Gruppe)
 
 ***
 
