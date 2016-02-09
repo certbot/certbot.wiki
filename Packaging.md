@@ -66,8 +66,7 @@ In Fedora 23+.
 https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=203405
 
 ### GNU Guix
-- http://hydra.gnu.org/job/gnu/master/letsencrypt-0.1.0.x86_64-linux
-- http://git.savannah.gnu.org/cgit/guix.git/commit/?id=9fd0838b
+- https://www.gnu.org/software/guix/package-list.html#letsencrypt
 
 ### OpenBSD
 
