@@ -40,7 +40,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Thisistap](https://thisistap.com/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/52))
 * [Tiger Technologies](https://www.tigertech.net/)  ([Source]( https://blog.tigertech.net/posts/lets-encrypt/ ))
 * [Uberspace.de](https://uberspace.de/) ([Source](https://blog.uberspace.de/lets-encrypt-rollt-an/))
-
+* [WebhostOne](https://www.webhostone.de/) ([Source](https://www.webhostone.de/lets-encrypt.html))
 ***
 
 
