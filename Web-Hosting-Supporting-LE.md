@@ -37,6 +37,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Pressjitsu.com](https://pressjitsu.com/) ([Source](https://pressjitsu.com/blog/ssl-wordpress-letsencrypt/))
 * [Progreso.pl](https://progreso.pl/) ([Source](https://progreso.pl/o_nas/newsroom/#news_78))
 * [PulseHeberg.com](http://pulseheberg.com/) ([Source](https://community.letsencrypt.org/t/shared-hosting/384/16))
+* [Sensson](https://www.sensson.net) ([Source](https://www.sensson.net/2016/02/21/webhosting-met-ssl-certificaten-van-letsencrypt/))
 * [Serversaurus](https://www.serversaurus.com.au/) ([Source](https://blog.serversaurus.com.au/free-ssl-with-lets-encrypt/))
 * [Schokokeks.org](https://schokokeks.org/) ([Source](https://schokokeks.org/blog/https-f-r-alle-mit-lets-encrypt))
 * [SiteGround.com](https://www.siteground.com/) ([Source](https://www.siteground.com/blog/lets-encrypt/))
