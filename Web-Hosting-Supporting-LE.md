@@ -6,6 +6,7 @@ _This is a community maintained list and does not guarantee implementation._
 
 * [blueboard.cz](https://blueboard.cz) ([Source](https://blog.blueboard.cz/ssl-certifikaty-pro-vsechny-klienty-zdarma/))
 * [Buyshared.net](http://buyshared.net/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/57))
+* [Certified Hosting](http://certifiedhosting.com/) ([Source](http://certifiedhosting.com/blog/tech-news/free-ssl-for-everyone/))
 * [checkdomain](https://www.checkdomain.de/) ([Source](https://www.checkdomain.de/ssl/zertifikat/ssl-free/))
 * [Configbox](https://www.configbox.com/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/48))
 * [Cyon.ch](https://www.cyon.ch/) ([Source](https://www.cyon.ch/blog/Lets-Encrypt-ist-da-Kostenlose-SSL-Zertifikate-fuer-alle))
@@ -88,6 +89,7 @@ _This is a community maintained list and does not guarantee implementation._
 * Inmotionhosting.com  ([Source](https://twitter.com/inmotionhosting/status/678085107891240960))
 * Linode (doesn't offer shared hosting)
 * Namecheap.com ([Source](https://gist.github.com/stopspazzing/c871f935771f14933c63))
+* 247-host.com (maybe anytime in the future, via support chat)
 
 ## Remarks
 Moved from [forums](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/).
