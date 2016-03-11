@@ -77,11 +77,9 @@ _This is a community maintained list and does not guarantee implementation._
 
 * Godaddy.com (no response via feedback email or tweeting to them directly)
 
-----------
-
 ## Dedicated Hosting:
 
-* [NodeChef.com] (https://nodechef.com) (Dedicated hosting for Node.js apps.) ([Source](https://nodechef.com/pricing/))
+* All Dedicated hosting supports installation. This is not a link directory page.
 
 ## No Planned Support:
 
