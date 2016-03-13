@@ -48,6 +48,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Tiger Technologies](https://www.tigertech.net/)  ([Source]( https://blog.tigertech.net/posts/lets-encrypt/ ))
 * [Uberspace.de](https://uberspace.de/) ([Source](https://blog.uberspace.de/lets-encrypt-rollt-an/))
 * [WebhostOne](https://www.webhostone.de/) ([Source](https://www.webhostone.de/lets-encrypt.html))
+* [Wetopi](https://www.wetopi.com/wordpress-ssl) ([Source](https://www.wetopi.com/wordpress-ssl))
 
 
 ***
