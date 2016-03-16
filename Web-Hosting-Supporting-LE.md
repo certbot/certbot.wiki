@@ -90,6 +90,7 @@ _This is a community maintained list and does not guarantee implementation._
 * Linode (doesn't offer shared hosting)
 * Namecheap.com ([Source](https://gist.github.com/stopspazzing/c871f935771f14933c63))
 * 247-host.com (maybe anytime in the future, via support chat)
+* Site5.com (no plans to support at all, except unmanaged vps - via support chat)
 
 ## Remarks
 Moved from [forums](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/).
