@@ -25,7 +25,7 @@
 
 - https://github.com/letsencrypt/letsencrypt/issues/511
 - https://github.com/letsencrypt/letsencrypt/issues/16
-- https://github.com/kelunik/aerys-acme
+- https://github.com/kelunik/acme-client
 - https://github.com/skoerfgen/CertLE
 
 ### Ruby
@@ -36,6 +36,7 @@
 - http://www.own-mailbox.com/
 - https://daplie.com/walnut
 - https://cloudfleet.io/
+- https://github.com/amphp/aerys (via https://github.com/kelunik/aerys-acme)
 
 ## Windows
 
