@@ -19,9 +19,10 @@ _This is a community maintained list and does not guarantee implementation._
 * [Gandi](https://www.gandi.net) ([Source](https://www.gandi.net/news/en/2016-01-12/6677-free_tlsssl_certificates_with_lets_encrypt_and_gandi/))
 * [GeekGhost](http://geekghost.net) ([Source](http://geekghost.net/1479-2/))
 * [Host4Geeks](https://host4geeks.com) ([Source](https://host4geeks.com/lets-encrypt-free-ssl-certificates/))
+* [Hosting4Real](http://hosting4real.net/)
+* [Hosting90 Systems](https://www.hosting90.cz/) ([Source](https://www.hosting90.cz/webhosting))
 * [HostM.com](https://www.hostm.com)  ([Source]( https://www.hostm.com/free-ssl-certificates))
 * [hostNET.de](https://www.hostnet.de)  ([Source]( https://www.hostnet.de/faq/wie-kann-ich-letsencrypt-nutzen.html))
-* [Hosting4Real](http://hosting4real.net/)
 * [Inertia Networks](https://inertianetworks.com)  ([Source]( https://secure.inertianetworks.com/inetsrv5/plugin/support_manager/knowledgebase/view/7/issuing-let-s-encrypt-ssl-certificates/2/))
 * [Infomaniak](https://infomaniak.com/) ([Source](https://news.infomaniak.com/en/certificats-ssl-gratuits-chez-infomaniak/))
 * [KeyCDN](https://www.keycdn.com) ([Source](https://www.keycdn.com/blog/free-ssl-certificates/))
@@ -57,7 +58,6 @@ _This is a community maintained list and does not guarantee implementation._
 
 ## Planned:
 
-* [Hosting90.cz](https://www.hosting90.cz/) ([Source](https://twitter.com/hosting90/status/685395297263026176))
 
 ***
 
