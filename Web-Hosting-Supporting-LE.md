@@ -20,7 +20,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [GeekGhost](http://geekghost.net) ([Source](http://geekghost.net/1479-2/))
 * [Host4Geeks](https://host4geeks.com) ([Source](https://host4geeks.com/lets-encrypt-free-ssl-certificates/))
 * [Hosting4Real](http://hosting4real.net/)
-* [Hosting90 Systems](https://www.hosting90.cz/) ([Source](https://www.hosting90.cz/webhosting))
+* [Hosting90 Systems](https://www.hosting90.cz/) ([Source](https://twitter.com/hosting90/status/711898647806533633))
 * [HostM.com](https://www.hostm.com)  ([Source]( https://www.hostm.com/free-ssl-certificates))
 * [hostNET.de](https://www.hostnet.de)  ([Source]( https://www.hostnet.de/faq/wie-kann-ich-letsencrypt-nutzen.html))
 * [Inertia Networks](https://inertianetworks.com)  ([Source]( https://secure.inertianetworks.com/inetsrv5/plugin/support_manager/knowledgebase/view/7/issuing-let-s-encrypt-ssl-certificates/2/))
