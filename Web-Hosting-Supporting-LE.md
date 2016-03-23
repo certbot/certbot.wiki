@@ -3,7 +3,7 @@ _This is a community maintained list and does not guarantee implementation._
 
 
 ## Web Hosting Providers with Let's Encrypt Support
-
+* [all-inkl.com](http://all-inkl.com) ([Source *in German*](https://www.ra-networks.at/2015/12/07/lets-encrypt-mit-all-inkl-com-nutzen/#comment-279))
 * [blueboard.cz](https://blueboard.cz) ([Source](https://blog.blueboard.cz/ssl-certifikaty-pro-vsechny-klienty-zdarma/))
 * [Buyshared.net](http://buyshared.net/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/57))
 * [Certified Hosting](http://certifiedhosting.com/) ([Source](http://certifiedhosting.com/blog/tech-news/free-ssl-for-everyone/))
@@ -64,7 +64,6 @@ _This is a community maintained list and does not guarantee implementation._
 
 ## Waiting/Delayed
 
-* [all-inkl.com](http://all-inkl.com) Implemented, but no official support until LE leaves beta. LE-certificates can be requested by mailing the support team.  ([Source *in German*](https://notizblog.tripax.de/2016/01/letsencrypt-funktioniert-derzeit-bei-all-inkl-com-nicht-mehr-frohes-neues-jahr/))
 * [Ventraip.com.au](https://ventraip.com.au/) & [Zuver.net.au](https://zuver.net.au/)  ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/36))
 * [madRooster.com](http://www.madrooster.com/) ([Source](https://twitter.com/madRooster/status/690670473382871041))
 * [Strato.de] (https://www.strato.de/) Waiting for Let's Encrypt beta to end to evaluate possible adoption for all customers. ([Source *in German*](https://blog.strato.de/verschluesselte-website-bald-standard/))
