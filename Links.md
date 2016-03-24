@@ -41,6 +41,7 @@
 ## Windows
 
 - https://github.com/ebekker/letsencrypt-win
+- https://github.com/kelunik/acme-client (with PHP)
 
 ## Other
 - https://freedns.afraid.org (free domains for testing purposes)
