@@ -93,6 +93,8 @@ _This is a community maintained list and does not guarantee implementation._
 * 247-host.com (maybe anytime in the future, via support chat)
 * Site5.com (no plans to support at all, except unmanaged vps - via support chat)
 * Netsons.com (no plans to support LE)
+* Hostpapa.ca (tech support said 'no plans')
+* Greengeeks.com (tech support said 'no plans and you can buy our SSL')
 
 ## Remarks
 Moved from [forums](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/).
