@@ -1,54 +1,107 @@
-- Official documentation: https://letsencrypt.readthedocs.org.
+## Official
+
+- [Official documentation](https://letsencrypt.readthedocs.org)
 - [Plugins](https://github.com/letsencrypt/letsencrypt/wiki/Plugins)
 
-## Guides
+## Other Let's Encrypt / ACME clients
 
-- General installation guide: https://coolaj86.com/articles/lets-encrypt-on-raspberry-pi/
-- [HAProxy](http://www.haproxy.org/) DVSNI challenge (port 443) forwarding: https://coolaj86.com/articles/lets-encrypt-with-haproxy/
-- [HAProxy ACME validation plugin](https://github.com/janeczku/haproxy-acme-validation-plugin) Adds support for Let's Encrypt client's 'webroot' method to HAProxy
+### Bash
 
-## Other Let's Encrypt / ACME clients:
+- [GetSSL](https://github.com/srvrco/getssl)
+- [Neilpang/le](https://github.com/Neilpang/le)
+- [LetsEncrypt.sh](https://github.com/lukas2511/letsencrypt.sh) (Perl)
 
 ### Browser
 
-- https://gethttpsforfree.com
-
-### Python
-
-- https://github.com/kuba/simp_le
-- https://github.com/diafygi/letsencrypt-nosudo ([all features currently supported in the official client](https://github.com/diafygi/letsencrypt-nosudo/issues/5))
-- https://github.com/mail-in-a-box/letsencrypt_simpleclient
-- https://github.com/diafygi/acme-tiny (less than 200 lines of code)
+- [Get HTTPS for free](https://gethttpsforfree.com)
 
 ### Go
 
-- https://github.com/xenolf/lego
-- https://github.com/google/goacme
-- https://github.com/hlandau/acme
-- https://github.com/ericchiang/letsencrypt
+- [Lego](https://github.com/xenolf/lego)
+- [GoACME](https://github.com/google/goacme)
+- [hlandau/acme](https://github.com/hlandau/acme)
+- [ericchiang/letsencrypt](https://github.com/ericchiang/letsencrypt)
+
+### HAProxy
+
+- [HAProxy ACME validation plugin](https://github.com/janeczku/haproxy-acme-validation-plugin)
 
 ### PHP
 
-- https://github.com/letsencrypt/letsencrypt/issues/511
-- https://github.com/letsencrypt/letsencrypt/issues/16
-- https://github.com/kelunik/acme-client
-- https://github.com/skoerfgen/CertLE
+- [kelunik/acme-client](https://github.com/kelunik/acme-client)
+- [CertLE](https://github.com/skoerfgen/CertLE)
+- [AcmePHP](https://github.com/acmephp/cli)
+- [LE Manager](https://github.com/analogic/lemanager)
+- [WordPress Plugin](https://github.com/tollmanz/lets-encrypt-wp)
+
+### Python
+
+- [No Sudo Client](https://github.com/diafygi/letsencrypt-nosudo)
+- [ACME Tiny](https://github.com/diafygi/acme-tiny)
+- [simp_le](https://github.com/kuba/simp_le)
+- [letsencrypt-nosudo](https://github.com/diafygi/letsencrypt-nosudo)
+- [mail-in-a-box/letsencrypt_simpleclient](https://github.com/mail-in-a-box/letsencrypt_simpleclient)
+- [ManuaLE](https://github.com/veeti/manuale) (Python 3)
+- [Let's ACME](https://github.com/neurobin/letsacme)
+- [letsencryptshell](https://mojzis.com/software/letsencryptshell/)
 
 ### Ruby
 
-- https://github.com/unixcharles/acme-client
+- [unixcharles/acme-client](https://github.com/unixcharles/acme-client)
+- [Multi-Server ACME Cert Management Dashboard](https://github.com/myfreeweb/freshcerts)
+- [Let's Encrypt CLI](https://github.com/zealot128/ruby-letsencrypt-cli)
+- [Ruby on Rails Plugin](https://github.com/lgromanowski/letsencrypt-plugin)
 
-## Projects integrating with Let's Encrypt:
-- https://caddyserver.com/
-- http://www.own-mailbox.com/
-- https://daplie.com/walnut
-- https://cloudfleet.io/
-- https://github.com/amphp/aerys (via https://github.com/kelunik/aerys-acme)
+### Windows
 
-## Windows
+- [letsencrypt-win](https://github.com/ebekker/letsencrypt-win) (.NET)
+- [letsencrypt-win-simple](https://github.com/Lone-Coder/letsencrypt-win-simple) (.NET)
+- [oocx/acme.net](https://github.com/oocx/acme.net) (.NET)
+- [kelunik/acme-client](https://github.com/kelunik/acme-client) (PHP)
 
-- https://github.com/ebekker/letsencrypt-win
-- https://github.com/kelunik/acme-client (with PHP)
+## Libraries
+
+### Go
+
+- [Lego](https://github.com/xenolf/lego)
+- [hlandau/acme](https://github.com/hlandau/acme/tree/master/acmeapi)
+
+### Java
+
+- [zero11it/acme-client](https://github.com/zero11it/acme-client)
+
+### Node
+
+- [letsencrypt/boulder](https://github.com/letsencrypt/boulder/tree/master/test/js)
+
+### Perl
+
+- [sludin/Protocol-ACME](https://github.com/sludin/Protocol-ACME)
+
+### PHP
+
+- [kelunik/acme-client](https://github.com/kelunik/acme)
+
+### Python
+
+- [mail-in-a-box/letsencrypt_simpleclient](https://github.com/mail-in-a-box/letsencrypt_simpleclient) (Python 3)
+
+### Ruby
+
+- [unixcharles/acme-client](https://github.com/unixcharles/acme-client)
+
+### Windows PowerShell
+
+- [ebekker/letsencrypt-win](https://github.com/ebekker/letsencrypt-win)
+
+## Projects integrating with Let's Encrypt
+
+- [Caddy](https://caddyserver.com/)
+- [Own-Mailbox](https://www.own-mailbox.com/)
+- [Daplie](https://daplie.com/walnut)
+- [Cloudfleet](https://cloudfleet.io/)
+- [Aerys](https://github.com/kelunik/aerys-acme)
+- [CentminMod LEMP Stack](https://community.centminmod.com/posts/20509/)
 
 ## Other
 
