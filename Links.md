@@ -102,6 +102,7 @@
 - [Cloudfleet](https://cloudfleet.io/)
 - [Aerys](https://github.com/kelunik/aerys-acme)
 - [CentminMod LEMP Stack](https://community.centminmod.com/posts/20509/)
+- [Mail-in-a-Box](https://mailinabox.email/)
 
 ## Other
 
