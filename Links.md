@@ -90,9 +90,9 @@
 
 - [unixcharles/acme-client](https://github.com/unixcharles/acme-client)
 
-### Windows PowerShell
+### Windows (.NET, PowerShell)
 
-- [ebekker/letsencrypt-win](https://github.com/ebekker/letsencrypt-win)
+- [ebekker/ACMESharp](https://github.com/ebekker/ACMESharp)
 
 ## Projects integrating with Let's Encrypt
 
