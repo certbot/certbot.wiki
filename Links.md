@@ -54,8 +54,9 @@
 
 ### Windows
 
-- [letsencrypt-win](https://github.com/ebekker/letsencrypt-win) (.NET)
+- [ACMESharp](https://github.com/ebekker/ACMESharp) (.NET, PowerShell)
 - [letsencrypt-win-simple](https://github.com/Lone-Coder/letsencrypt-win-simple) (.NET)
+- [Certify](https://github.com/webprofusion/Certify) GUI (.NET, WinForms)
 - [oocx/acme.net](https://github.com/oocx/acme.net) (.NET)
 - [kelunik/acme-client](https://github.com/kelunik/acme-client) (PHP)
 
@@ -90,9 +91,9 @@
 
 - [unixcharles/acme-client](https://github.com/unixcharles/acme-client)
 
-### Windows (.NET, PowerShell)
+### Windows
 
-- [ebekker/ACMESharp](https://github.com/ebekker/ACMESharp)
+- [ebekker/ACMESharp](https://github.com/ebekker/ACMESharp) (.NET, PowerShell)
 
 ## Projects integrating with Let's Encrypt
 
