@@ -90,6 +90,7 @@ _This is a community maintained list and does not guarantee implementation._
 * Inmotionhosting.com  ([Source](https://twitter.com/inmotionhosting/status/678085107891240960))
 * Linode (doesn't offer shared hosting)
 * Namecheap.com ([Source](https://gist.github.com/stopspazzing/c871f935771f14933c63))
+* Hostripples.com (no plans, via live chat)
 * 247-host.com (maybe anytime in the future, via support chat)
 * Site5.com (no plans to support at all, except unmanaged vps - via support chat)
 * Netsons.com (no plans to support LE)
