@@ -47,6 +47,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Schokokeks.org](https://schokokeks.org/) ([Source](https://schokokeks.org/blog/https-f-r-alle-mit-lets-encrypt))
 * [SiteGround.com](https://www.siteground.com/) ([Source](https://www.siteground.com/blog/lets-encrypt/))
 * [Squidix](https://squidix.com/) ([Source](https://squidix.com/blog/squidix-is-now-support-lets-encrypt-on-all-sharedresellersemi-plans/))
+* [TD Web Services](https://tdwebservices.com/)
 * [Thisistap](https://thisistap.com/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/52))
 * [Tiger Technologies](https://www.tigertech.net/)  ([Source]( https://blog.tigertech.net/posts/lets-encrypt/ ))
 * [Uberspace.de](https://uberspace.de/) ([Source](https://blog.uberspace.de/lets-encrypt-rollt-an/))
