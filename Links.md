@@ -26,6 +26,10 @@
 
 - [HAProxy ACME validation plugin](https://github.com/janeczku/haproxy-acme-validation-plugin)
 
+### nginx
+
+- [lua-resty-auto-ssl](https://github.com/GUI/lua-resty-auto-ssl)
+
 ### PHP
 
 - [kelunik/acme-client](https://github.com/kelunik/acme-client)
