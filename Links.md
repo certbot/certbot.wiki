@@ -90,6 +90,7 @@
 ### Python
 
 - [mail-in-a-box/letsencrypt_simpleclient](https://github.com/mail-in-a-box/letsencrypt_simpleclient) (Python 3)
+- [txacme](https://github.com/mithrandi/txacme) (Twisted client for Python 2 / 3)
 
 ### Ruby
 
