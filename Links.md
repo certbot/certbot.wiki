@@ -108,6 +108,7 @@
 - [Aerys](https://github.com/kelunik/aerys-acme)
 - [CentminMod LEMP Stack](https://community.centminmod.com/posts/20509/)
 - [Mail-in-a-Box](https://mailinabox.email/)
+- [Froxlor Server Management Panel](https://www.froxlor.org/)
 
 ## Other
 
