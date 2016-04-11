@@ -56,6 +56,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [WebhostOne](https://www.webhostone.de/) ([Source](https://www.webhostone.de/lets-encrypt.html))
 * [Wetopi](https://wetopi.com/) ([Source](https://wetopi.com/wordpress-ssl))
 * [wp-webhosting.de](https://www.wp-webhosting.de/) ([Source *in German*](https://www.internetwerk.de/blog/webhosting/2015/12/04/kostenlose-ssl-zertifikate-fuer-alle/))
+* [Dwe Gruppe](https://www.dwe-gruppe.eu) ([Source *in German*](https://www.dwe-gruppe.eu/news/18/news_single.html))
 
 
 ***
@@ -73,8 +74,6 @@ _This is a community maintained list and does not guarantee implementation._
 * [madRooster.com](http://www.madrooster.com/) ([Source](https://twitter.com/madRooster/status/690670473382871041))
 * [Strato.de] (https://www.strato.de/) Waiting for Let's Encrypt beta to end to evaluate possible adoption for all customers. ([Source *in German*](https://blog.strato.de/verschluesselte-website-bald-standard/))
 * [Hostgator] (https://www.hostgator.com/) Implementation of Let's Encrypt has been relayed internally for further consideration. ([Source](https://twitter.com/hgsupport/status/694292490485133313))
-* [Swsh](https://www.swsh.pw) Implementation is in preparation
-* [Dwe Gruppe](https://www.dwe-gruppe.eu) Implementation is in preparation
 
 ***
 
