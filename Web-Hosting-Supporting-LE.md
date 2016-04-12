@@ -82,7 +82,7 @@ _This is a community maintained list and does not guarantee implementation._
 ## Unconfirmed:
 
 * Godaddy.com (no response via feedback email or tweeting to them directly)
-* [spolehlive-servery.cz](https://www.spolehlive-servery.cz) (information via support ticket; planned to ~ autumn 2016)
+* [spolehlive-servery.cz](https://www.spolehlive-servery.cz) & [cesky-hosting.cz](https://www.cesky-hosting.cz)  (information via support ticket; planned to ~ autumn 2016)
 
 ## Dedicated Hosting:
 
