@@ -30,6 +30,11 @@
 
 - [lua-resty-auto-ssl](https://github.com/GUI/lua-resty-auto-ssl)
 
+### Node.js
+
+- [letsencrypt-cli](https://github.com/Daplie/letsencrypt-cli)
+- [letsencrypt-express](https://github.com/Daplie/letsencrypt-express)
+
 ### PHP
 
 - [kelunik/acme-client](https://github.com/kelunik/acme-client)
@@ -75,8 +80,9 @@
 
 - [zero11it/acme-client](https://github.com/zero11it/acme-client)
 
-### Node
+### Node.js
 
+- [letsencrypt](https://github.com/Daplie/node-letsencrypt)
 - [letsencrypt/boulder](https://github.com/letsencrypt/boulder/tree/master/test/js)
 
 ### Perl
