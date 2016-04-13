@@ -17,6 +17,7 @@
 
 ### Go
 
+- [Caddy](https://caddyserver.com)
 - [Lego](https://github.com/xenolf/lego)
 - [GoACME](https://github.com/google/goacme)
 - [hlandau/acme](https://github.com/hlandau/acme)
