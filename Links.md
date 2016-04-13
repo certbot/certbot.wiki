@@ -32,8 +32,8 @@
 
 ### Node.js
 
-- [letsencrypt-cli](https://github.com/Daplie/letsencrypt-cli)
-- [letsencrypt-express](https://github.com/Daplie/letsencrypt-express)
+- [Daplie/letsencrypt-cli](https://github.com/Daplie/letsencrypt-cli)
+- [Daplie/letsencrypt-express](https://github.com/Daplie/letsencrypt-express)
 
 ### PHP
 
@@ -82,7 +82,7 @@
 
 ### Node.js
 
-- [letsencrypt](https://github.com/Daplie/node-letsencrypt)
+- [Daplie/letsencrypt](https://github.com/Daplie/node-letsencrypt)
 - [letsencrypt/boulder](https://github.com/letsencrypt/boulder/tree/master/test/js)
 
 ### Perl
