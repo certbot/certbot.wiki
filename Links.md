@@ -49,7 +49,6 @@
 - [No Sudo Client](https://github.com/diafygi/letsencrypt-nosudo)
 - [ACME Tiny](https://github.com/diafygi/acme-tiny)
 - [simp_le](https://github.com/kuba/simp_le)
-- [letsencrypt-nosudo](https://github.com/diafygi/letsencrypt-nosudo)
 - [mail-in-a-box/letsencrypt_simpleclient](https://github.com/mail-in-a-box/letsencrypt_simpleclient)
 - [ManuaLE](https://github.com/veeti/manuale) (Python 3)
 - [Let's ACME](https://github.com/neurobin/letsacme)
