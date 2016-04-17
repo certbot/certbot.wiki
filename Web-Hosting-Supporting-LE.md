@@ -4,6 +4,7 @@ _This is a community maintained list and does not guarantee implementation._
 
 ## Web Hosting Providers with Let's Encrypt Support
 * [all-inkl.com](http://all-inkl.com) ([Source](http://kasserver.com/news.php#111), [more detailed instructions ](https://www.ra-networks.at/2015/12/07/lets-encrypt-mit-all-inkl-com-nutzen/#comment-279)) (*both in German*)
+* [Apis Networks](https://apisnetworks.com/)([Source](http://updates.apisnetworks.com/2016/02/lets-encrypt-is-here/))
 * [blueboard.cz](https://blueboard.cz) ([Source](https://blog.blueboard.cz/ssl-certifikaty-pro-vsechny-klienty-zdarma/))
 * [Buyshared.net](http://buyshared.net/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/57))
 * [Certified Hosting](http://certifiedhosting.com/) ([Source](http://certifiedhosting.com/blog/tech-news/free-ssl-for-everyone/))
@@ -13,6 +14,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Cloudways](https://www.cloudways.com/) ([Source](http://www.cloudways.com/blog/lets-encrypt-free-ssl-on-cloud/))
 * [Deep.ch](http://deep.ch/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/51))
 * [Dreamhost.com](https://www.dreamhost.com/) ([Source](https://www.dreamhost.com/blog/2016/01/20/free-ssltls-certificates-at-dreamhost-with-lets-encrypt/))
+* [Dwe Gruppe](https://www.dwe-gruppe.eu) ([Source *in German*](https://www.dwe-gruppe.eu/news/18/news_single.html))
 * [EDIS.AT, Austria](http://www.edis.at/) ([Source](http://www.edis.at/de/hosting/letsencrypt-ssl-tls-zertifikate/))
 * [Eidolonhost.com](https://eidolonhost.com) ([Source](https://eidolonhost.com/forums/index.php/topic,2.0.html))
 * [ElbiaHosting.sk](http://www.elbiahosting.sk/) ([Source](https://www.facebook.com/elbiahosting/photos/a.591086047574269.148637.556646721018202/1221680761181458/))
@@ -29,11 +31,13 @@ _This is a community maintained list and does not guarantee implementation._
 * [Inertia Networks](https://inertianetworks.com)  ([Source]( https://secure.inertianetworks.com/inetsrv5/plugin/support_manager/knowledgebase/view/7/issuing-let-s-encrypt-ssl-certificates/2/))
 * [Infomaniak](https://infomaniak.com/) ([Source](https://news.infomaniak.com/en/certificats-ssl-gratuits-chez-infomaniak/))
 * [KeyCDN](https://www.keycdn.com) ([Source](https://www.keycdn.com/blog/free-ssl-certificates/))
+* [Krystal Hosting](https://krystal.co.uk/)([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/86))
 * [MilesWeb](https://www.milesweb.com) ([Source]( https://twitter.com/chinmaydingore/status/691988956565495808))
 * [MonsterMegs](https://www.monstermegs.com) ([Source]( https://blog.monstermegs.com/free-lets-encrypt-ssl-certificates/))
 * [Mydevil.net](https://www.mydevil.net/) ([Source](https://wiki.mydevil.net/Let's_Encrypt))
 * [Mythic Beasts](https://www.mythic-beasts.com/) ([Source](http://blog.mythic-beasts.com/2016/01/29/free-ssl-certificates-for-hosting-accounts/))
 * [Netcup.de] (https://www.netcup.de/) ([Source](http://www.netcup-news.de/2016/02/04/lets-encrypt-internetprovider-netcup-integriert-kostenlose-ssl-zertifikate-in-webhosting-angebote-2/))
+* [NewHostServers.net](http://newhostservers.com/)([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/85))
 * [Ngage Hosting](https://www.ngagehosting.uk/) ([Source](https://clients.ngagehosting.uk/knowledgebase.php?action=displayarticle&id=1))
 * [Novatrend.ch](https://www.novatrend.ch/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-letsencrypt-org/6920/18))
 * [Ntechit.de](https://ntechit.de/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/35))
@@ -58,8 +62,9 @@ _This is a community maintained list and does not guarantee implementation._
 * [webgo](https://www.webgo.de/) ([Source](https://www.webgo.de/blog/webgo-webhosting-jetzt-kostenlos-ssl-verschluesselung-nutzen-mit-lets-encrypt/))
 * [WebhostOne](https://www.webhostone.de/) ([Source](https://www.webhostone.de/lets-encrypt.html))
 * [Wetopi](https://wetopi.com/) ([Source](https://wetopi.com/wordpress-ssl))
+* [Wordpress.com](https://wordpress.com/) ([Source](https://en.blog.wordpress.com/2016/04/08/https-everywhere-encryption-for-all-wordpress-com-sites/))
 * [wp-webhosting.de](https://www.wp-webhosting.de/) ([Source *in German*](https://www.internetwerk.de/blog/webhosting/2015/12/04/kostenlose-ssl-zertifikate-fuer-alle/))
-* [Dwe Gruppe](https://www.dwe-gruppe.eu) ([Source *in German*](https://www.dwe-gruppe.eu/news/18/news_single.html))
+* [XiNiX](http://www.xinix.co/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/66))
 
 
 ***
@@ -92,6 +97,7 @@ _This is a community maintained list and does not guarantee implementation._
 
 ## No Planned Support:
 
+* 1and1.com ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/77))
 * Amazili-communication (Not a hosting company)
 * Hostinger.com (no plans to support LE)
 * Inmotionhosting.com  ([Source](https://twitter.com/inmotionhosting/status/678085107891240960))
