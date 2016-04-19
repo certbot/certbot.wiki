@@ -82,6 +82,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [madRooster.com](http://www.madrooster.com/) ([Source](https://twitter.com/madRooster/status/690670473382871041))
 * [Strato.de] (https://www.strato.de/) Waiting for Let's Encrypt beta to end to evaluate possible adoption for all customers. ([Source *in German*](https://blog.strato.de/verschluesselte-website-bald-standard/))
 * [Hostgator] (https://www.hostgator.com/) Implementation of Let's Encrypt has been relayed internally for further consideration. ([Source](https://twitter.com/hgsupport/status/694292490485133313))
+* [Tsohost] (https://www.tsohost.com/) Not supported, but the team are looking into it. ([Source](https://twitter.com/tsohost/status/722448514228318208))
 
 ***
 
