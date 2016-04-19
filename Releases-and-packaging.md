@@ -10,7 +10,7 @@ We release packages and upload them to PyPI (wheels and source tarballs).
 
 The following scripts are used in the process:
 
-- https://github.com/letsencrypt/letsencrypt/blob/master/tools/dev-release.sh
+- https://github.com/letsencrypt/letsencrypt/blob/master/tools/release.sh
 - https://gist.github.com/kuba/b9a3a2ca3bd35b8368ef
 
 We currently version as `0.0.0.devYYYYMMDD`, and will change at GA time to the following scheme:
