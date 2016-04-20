@@ -2,6 +2,7 @@
 
 - [Official documentation](https://letsencrypt.readthedocs.org)
 - [Plugins](https://github.com/letsencrypt/letsencrypt/wiki/Plugins)
+- [Integration Guide (advice on writing a client)](https://community.letsencrypt.org/t/integration-guide)
 
 ## Other Let's Encrypt / ACME clients
 
