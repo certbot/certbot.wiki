@@ -8,7 +8,7 @@
 ### Bash
 
 - [GetSSL](https://github.com/srvrco/getssl)
-- [Neilpang/acme.sh](https://github.com/Neilpang/acme.sh)
+- [acme.sh](https://github.com/Neilpang/acme.sh) (Compatible to bash, dash and sh)
 - [LetsEncrypt.sh](https://github.com/lukas2511/letsencrypt.sh) (Perl)
 
 ### Browser
