@@ -102,7 +102,7 @@ _This is a community maintained list and does not guarantee implementation._
 * 1and1.com ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/77))
 * Amazili-communication (Not a hosting company)
 * Hostinger.com (no plans to support LE)
-* HostEurope.de (according to email customer support)
+* HostEurope.de (via email reply from customer support)
 * Inmotionhosting.com  ([Source](https://twitter.com/inmotionhosting/status/678085107891240960))
 * Linode (doesn't offer shared hosting)
 * Namecheap.com ([Source](https://gist.github.com/stopspazzing/c871f935771f14933c63))
