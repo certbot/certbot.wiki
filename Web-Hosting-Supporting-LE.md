@@ -59,6 +59,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Tiger Technologies](https://www.tigertech.net/)  ([Source]( https://blog.tigertech.net/posts/lets-encrypt/ ))
 * [TrafficPlanet Hosting](https://trafficplanethosting.com/) ([Source]( https://trafficplanethosting.com/page/free-ssl-certificates/ ))
 * [Uberspace.de](https://uberspace.de/) ([Source](https://blog.uberspace.de/lets-encrypt-rollt-an/))
+* [UnoEuro](https://en.unoeuro.com/) ([Source](https://blog.unoeuro.com/2016/04/ny-feature-lets-encrypt-certifikater/) *– in Danish*)
 * [Webfaction](https://webfaction.com/) ([some support](https://community.webfaction.com/questions/19722/is-the-letsencrypt-certificate-service-supported/19723) including [a third-party open-source utility to automate the process](https://github.com/will-in-wi/letsencrypt-webfaction), and [wider support depends on formal release of Let's Encrypt](https://community.webfaction.com/questions/18989/using-lets-encrypt-to-get-ssl-certificates/18990)
 * [webgo](https://www.webgo.de/) ([Source](https://www.webgo.de/blog/webgo-webhosting-jetzt-kostenlos-ssl-verschluesselung-nutzen-mit-lets-encrypt/))
 * [WebhostOne](https://www.webhostone.de/) ([Source](https://www.webhostone.de/lets-encrypt.html))
