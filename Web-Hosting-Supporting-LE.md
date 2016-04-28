@@ -74,7 +74,7 @@ _This is a community maintained list and does not guarantee implementation._
 
 
 ## Planned:
-* [Pagely](https://pagley.com/) 
+* [Pagely](https://pagely.com/) 
 
 ***
 
