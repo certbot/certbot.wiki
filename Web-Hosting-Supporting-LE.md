@@ -43,6 +43,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Ngage Hosting](https://www.ngagehosting.uk/) ([Source](https://clients.ngagehosting.uk/knowledgebase.php?action=displayarticle&id=1))
 * [Novatrend.ch](https://www.novatrend.ch/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-letsencrypt-org/6920/18))
 * [Ntechit.de](https://ntechit.de/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/35))
+* [Nucleus.be](https://www.nucleus.be) ([Source](https://www.nucleus.be/en/blog/free-ssl-certificates-for-all-customers/))
 * [Online.net](https://www.online.net/) ([Source](https://community.letsencrypt.org/t/shared-hosting/384/11))
 * [Openminds.be](https://www.openminds.be/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-letsencrypt-org/6920/22))
 * [Planethoster.net](https://www.planethoster.net/) ([Source](https://forums.planethoster.net/threads/exclusive-free-ssl-to-all-our-customers.4731/#post-17876))
