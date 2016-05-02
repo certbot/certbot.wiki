@@ -37,6 +37,10 @@
 - [Daplie/letsencrypt-cli](https://github.com/Daplie/letsencrypt-cli)
 - [Daplie/letsencrypt-express](https://github.com/Daplie/letsencrypt-express)
 
+### Perl
+
+- [le.pl](https://github.com/do-know/Crypt-LE) (aka [ZeroSSL](https://ZeroSSL.com/))
+
 ### PHP
 
 - [kelunik/acme-client](https://github.com/kelunik/acme-client)
@@ -88,6 +92,7 @@
 
 ### Perl
 
+- [Crypt::LE](https://github.com/do-know/Crypt-LE)
 - [sludin/Protocol-ACME](https://github.com/sludin/Protocol-ACME)
 
 ### PHP
