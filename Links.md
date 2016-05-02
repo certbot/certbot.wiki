@@ -84,6 +84,7 @@
 ### Java
 
 - [zero11it/acme-client](https://github.com/zero11it/acme-client)
+- [shred/acme4j](https://github.com/shred/acme4j)
 
 ### Node.js
 
