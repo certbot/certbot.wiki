@@ -36,6 +36,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [KeyCDN](https://www.keycdn.com) ([Source](https://www.keycdn.com/blog/free-ssl-certificates/))
 * [Krystal Hosting](https://krystal.co.uk/)([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/86))
 * [Level27](https://level27.be) ([Source](https://level27.be/blog/lets-encrypt))
+* [madRooster.com](http://www.madrooster.com/) ([Source](https://twitter.com/madRooster/status/721742100757393410))
 * [MilesWeb](https://www.milesweb.com) ([Source]( https://twitter.com/chinmaydingore/status/691988956565495808))
 * [MonsterMegs](https://www.monstermegs.com) ([Source]( https://blog.monstermegs.com/free-lets-encrypt-ssl-certificates/))
 * [Mydevil.net](https://www.mydevil.net/) ([Source](https://wiki.mydevil.net/Let's_Encrypt))
@@ -88,7 +89,6 @@ _This is a community maintained list and does not guarantee implementation._
 ## Waiting/Delayed
 
 * [Ventraip.com.au](https://ventraip.com.au/) & [Zuver.net.au](https://zuver.net.au/)  ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/36))
-* [madRooster.com](http://www.madrooster.com/) ([Source](https://twitter.com/madRooster/status/690670473382871041))
 * [Strato.de] (https://www.strato.de/) Waiting for Let's Encrypt beta to end to evaluate possible adoption for all customers. ([Source *in German*](https://blog.strato.de/verschluesselte-website-bald-standard/))
 * [Hostgator] (https://www.hostgator.com/) Implementation of Let's Encrypt has been relayed internally for further consideration. ([Source](https://twitter.com/hgsupport/status/694292490485133313))
 * [Tsohost] (https://www.tsohost.com/) Not supported, but the team are looking into it. ([Source](https://twitter.com/tsohost/status/722448514228318208))
