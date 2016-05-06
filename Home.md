@@ -1,4 +1,4 @@
-# Welcome to the letsencrypt wiki!
+# Welcome to the Certbot wiki!
 
 See https://letsencrypt.readthedocs.org for up-to-date documentation.
 
