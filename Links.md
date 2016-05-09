@@ -10,7 +10,7 @@
 
 - [GetSSL](https://github.com/srvrco/getssl)
 - [acme.sh](https://github.com/Neilpang/acme.sh) (Compatible to bash, dash and sh)
-- [LetsEncrypt.sh](https://github.com/lukas2511/letsencrypt.sh) (Perl)
+- [letsencrypt.sh](https://github.com/lukas2511/letsencrypt.sh) (Compatible to bash and zsh)
 
 ### Browser
 
