@@ -1,6 +1,6 @@
 ## Official
 
-- [Official documentation](https://letsencrypt.readthedocs.org)
+- [Official documentation](https://certbot.eff.org/docs/)
 - [Plugins](https://github.com/letsencrypt/letsencrypt/wiki/Plugins)
 - [Integration Guide (advice on writing a client)](https://community.letsencrypt.org/t/integration-guide)
 
