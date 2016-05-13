@@ -4,7 +4,7 @@ Officially supported plugins can be found at https://certbot.eff.org/docs/using.
 
 ## Community
 
-This list is maintained by the community and you are very welcome to update it! Please refer to the documentation if you would like to learn how to create a new plugin.
+~~This list is maintained by the community and you are very welcome to update it! Please refer to the documentation if you would like to learn how to create a new plugin.~~ This list is deprecated!  Please add third party plugins [to the docs](https://github.com/certbot/certbot/blob/master/docs/using.rst#plugins) and make a pull request (if you want a wiki-like editing experience, [try this link](https://github.com/certbot/certbot/edit/master/docs/using.rst)).
 
 Plugin | Authenticator | Installer | Comments
 --- | :---: | :---: | ---
