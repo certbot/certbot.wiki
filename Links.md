@@ -1,7 +1,7 @@
 ## Official
 
 - [Official documentation](https://certbot.eff.org/docs/)
-- [Plugins](https://github.com/letsencrypt/letsencrypt/wiki/Plugins)
+- [Plugins](https://github.com/certbot/certbot/wiki/Plugins)
 - [Integration Guide (advice on writing a client)](https://community.letsencrypt.org/t/integration-guide)
 
 ## Other Let's Encrypt / ACME clients
