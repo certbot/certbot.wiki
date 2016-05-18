@@ -78,7 +78,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [World4You Internet Services GmbH](https://www.world4you.com/) ([Source *in German*] (https://www.world4you.at/de/webhosting/ssl.html/))
 * [wp-webhosting.de](https://www.wp-webhosting.de/) ([Source *in German*](https://www.internetwerk.de/blog/webhosting/2015/12/04/kostenlose-ssl-zertifikate-fuer-alle/))
 * [XiNiX](http://www.xinix.co/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/66))
-* [UnoEuro](http://www.xinix.co/) ([Source *in Danish*](https://blog.unoeuro.com/2016/ny-feature-lets-encrypt-certifikater/))
+* [UnoEuro](https://www.unoeuro.com) ([Source *in Danish*](https://blog.unoeuro.com/2016/ny-feature-lets-encrypt-certifikater/))
 
 
 ***
