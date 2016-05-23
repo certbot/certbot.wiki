@@ -39,6 +39,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Krystal Hosting](https://krystal.co.uk/)([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/86))
 * [Level27](https://level27.be) ([Source](https://level27.be/blog/lets-encrypt))
 * [madRooster.com](http://www.madrooster.com/) ([Source](https://twitter.com/madRooster/status/721742100757393410))
+* [manitu](https://www.manitu.de) ([Source](https://www.manitu.de/webhosting/))
 * [MilesWeb](https://www.milesweb.com) ([Source]( https://twitter.com/chinmaydingore/status/691988956565495808))
 * [MonsterMegs](https://www.monstermegs.com) ([Source]( https://blog.monstermegs.com/free-lets-encrypt-ssl-certificates/))
 * [Mydevil.net](https://www.mydevil.net/) ([Source](https://wiki.mydevil.net/Let's_Encrypt))
