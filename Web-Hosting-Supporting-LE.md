@@ -8,6 +8,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [all-inkl.com](http://all-inkl.com) ([Source](http://kasserver.com/news.php#111), [more detailed instructions ](https://www.ra-networks.at/2015/12/07/lets-encrypt-mit-all-inkl-com-nutzen/#comment-279)) (*both in German*)
 * [Apis Networks](https://apisnetworks.com/)([Source](http://updates.apisnetworks.com/2016/02/lets-encrypt-is-here/))
 * [blueboard.cz](https://blueboard.cz) ([Source](https://blog.blueboard.cz/ssl-certifikaty-pro-vsechny-klienty-zdarma/))
+* [Brontobytes](https://www.brontobytes.com/) ([Source](https://www.brontobytes.com/announcements/39/Free-SSL-Certificate-for-everyone.html))
 * [Brownrice Internet](https://hosting.brownrice.com) ([Source](http://blog.brownrice.com/2016/server-stuff/letsencrypt-automated-fee-ssl/))
 * [Buyshared.net](http://buyshared.net/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/57))
 * [Certified Hosting](http://certifiedhosting.com/) ([Source](http://certifiedhosting.com/blog/tech-news/free-ssl-for-everyone/))
