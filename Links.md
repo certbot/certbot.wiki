@@ -125,6 +125,7 @@
 - [Mail-in-a-Box](https://mailinabox.email/)
 - [Froxlor Server Management Panel](https://www.froxlor.org/)
 - [Mesosphere DCOS](https://mesosphere.com/blog/2016/04/06/lets-encrypt-dcos/)
+- [Virtualmin Web Hosting Control Panel](https://www.virtualmin.com/)
 
 ## Other
 
