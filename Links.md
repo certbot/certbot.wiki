@@ -8,7 +8,7 @@
 
 ### Bash
 
-- [GetSSL](https://github.com/srvrco/getssl)
+- [GetSSL](https://github.com/srvrco/getssl) (bash, also automates certs on remote hosts via ssh) 
 - [acme.sh](https://github.com/Neilpang/acme.sh) (Compatible to bash, dash and sh)
 - [letsencrypt.sh](https://github.com/lukas2511/letsencrypt.sh) (Compatible to bash and zsh)
 - [gheift/letsencrypt.sh](https://github.com/gheift/letsencrypt.sh)
