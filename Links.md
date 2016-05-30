@@ -66,6 +66,7 @@
 - [Multi-Server ACME Cert Management Dashboard](https://github.com/myfreeweb/freshcerts)
 - [Let's Encrypt CLI](https://github.com/zealot128/ruby-letsencrypt-cli)
 - [Ruby on Rails Plugin](https://github.com/lgromanowski/letsencrypt-plugin)
+- [Acmesmith, An effective ACME client: Manage keys on the cloud (AWS and more)](https://github.com/sorah/acmesmith)
 
 ### Windows
 
