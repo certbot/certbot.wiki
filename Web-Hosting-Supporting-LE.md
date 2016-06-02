@@ -36,7 +36,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [hostNET.de](https://www.hostnet.de)  ([Source]( https://www.hostnet.de/faq/wie-kann-ich-letsencrypt-nutzen.html))
 * [Inertia Networks](https://inertianetworks.com)  ([Source]( https://secure.inertianetworks.com/inetsrv5/plugin/support_manager/knowledgebase/view/7/issuing-let-s-encrypt-ssl-certificates/2/))
 * [Infomaniak](https://infomaniak.com/) ([Source](https://news.infomaniak.com/en/certificats-ssl-gratuits-chez-infomaniak/))
-* [KLE-Hosting](https://www.kle-hosting.de) ([Source](https://www.kle-hosting.de/webhosting/))
+* [KLE-Hosting](https://www.kle-hosting.de) ([Source in Germany](https://www.kle-hosting.de/webhosting/))
 * [KeyCDN](https://www.keycdn.com) ([Source](https://www.keycdn.com/blog/free-ssl-certificates/))
 * [Krystal Hosting](https://krystal.co.uk/)([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/86))
 * [Level27](https://level27.be) ([Source](https://level27.be/blog/lets-encrypt))
