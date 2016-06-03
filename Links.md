@@ -1,6 +1,6 @@
 ## Recommended Client
 
-We recommend the [certbot](https://certbot.eff.org/) client.
+Let's Encrypt recommends the [certbot](https://certbot.eff.org/) client.
 
 ## Other Let's Encrypt / ACME clients
 
