@@ -14,6 +14,7 @@ Let's Encrypt recommends the [certbot](https://certbot.eff.org/) client.
 ### Browser
 
 - [Get HTTPS for free](https://gethttpsforfree.com)
+- [ZeroSSL](https://ZeroSSL.com) (Fully in-browser process, inc. CSR generation)
 
 ### C
 - [Letskencrypt](https://kristaps.bsd.lv/letskencrypt/)
