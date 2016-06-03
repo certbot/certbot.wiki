@@ -1,8 +1,6 @@
-## Official
+## Recommended Client
 
-- [Official documentation](https://certbot.eff.org/docs/)
-- [Plugins](https://github.com/certbot/certbot/wiki/Plugins)
-- [Integration Guide (advice on writing a client)](https://community.letsencrypt.org/t/integration-guide)
+We recommend the [certbot](https://certbot.eff.org/) client.
 
 ## Other Let's Encrypt / ACME clients
 
