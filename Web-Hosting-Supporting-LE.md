@@ -120,6 +120,7 @@ _This is a community maintained list and does not guarantee implementation._
 
 * 1and1.com ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/77))
 * Amazili-communication (Not a hosting company)
+* df.eu (DomainFactory - no plans to support LE, [Source *in German*](https://www.df.eu/forum/threads/76119-Unterst%C3%BCtzung-von-Let-s-encrypt-Langfristiges-SSL-Konzept-von-Domainfactory/page3?p=499684#post499684))
 * Hostinger.com (no plans to support LE)
 * HostEurope.de (via email reply from customer support; LE can be installed manually)
 * Inmotionhosting.com  ([Source](https://twitter.com/inmotionhosting/status/678085107891240960))
