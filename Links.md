@@ -51,6 +51,7 @@ Let's Encrypt recommends the [certbot](https://certbot.eff.org/) client.
 - [AcmePHP](https://github.com/acmephp/cli)
 - [LE Manager](https://github.com/analogic/lemanager)
 - [WordPress Plugin](https://github.com/tollmanz/lets-encrypt-wp)
+- [Let's Encrypt for Hiawatha](https://github.com/hsleisink/hiawatha/tree/master/extra/letsencrypt)
 
 ### Python
 
