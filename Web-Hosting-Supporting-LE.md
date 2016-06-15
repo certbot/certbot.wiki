@@ -27,6 +27,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [ElbiaHosting.sk](http://www.elbiahosting.sk/) ([Source](https://www.facebook.com/elbiahosting/photos/a.591086047574269.148637.556646721018202/1221680761181458/))
 * [Espace2001.com](https://www.espace2001.com) ([Source](http://cp.espace2001.com/announcements.php?id=8))
 * [EvenNode.com](http://www.evennode.com) ([Source](http://blog.evennode.com/lets-encrypt-ssl-certificates-support/))
+* [fortrabbit](https://www.fortrabbit.com) ([Source](https://blog.fortrabbit.com/tls-free-launched))
 * [FlockHosting](http://flockhosting.com/) ([Source](http://blog.flockhosting.com/tags/free-ssl/))
 * [Funio.com](https://www.funio.com) ([Source](https://kb.funio.com/view/id/98912157/))
 * [Gandi](https://www.gandi.net) ([Source](https://www.gandi.net/news/en/2016-01-12/6677-free_tlsssl_certificates_with_lets_encrypt_and_gandi/))
