@@ -95,6 +95,7 @@ _This is a community maintained list and does not guarantee implementation._
 
 
 ## Planned:
+* [RAIDBOXES.de](https://raidboxes.de/) / [RAIDBOXES.eu](https://raidboxes.eu/) 
 * [Pagely](https://pagely.com/) 
 * [Kinsta](https://kinsta.com/)
 
