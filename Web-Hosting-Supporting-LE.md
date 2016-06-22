@@ -32,6 +32,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Funio.com](https://www.funio.com) ([Source](https://kb.funio.com/view/id/98912157/))
 * [Gandi](https://www.gandi.net) ([Source](https://www.gandi.net/news/en/2016-01-12/6677-free_tlsssl_certificates_with_lets_encrypt_and_gandi/))
 * [GeekGhost](http://geekghost.net) ([Source](http://geekghost.net/1479-2/))
+* [GoDaddy](https://www.godaddy.com/) ([Source](https://www.godaddy.com/help/install-a-lets-encrypt-ssl-apache-20245))
 * [Host4Geeks](https://host4geeks.com) ([Source](https://host4geeks.com/lets-encrypt-free-ssl-certificates/))
 * [Hosting4Real](http://hosting4real.net/)
 * [Hosting90 Systems](https://www.hosting90.cz/) ([Source](https://twitter.com/hosting90/status/711898647806533633))
@@ -113,7 +114,6 @@ _This is a community maintained list and does not guarantee implementation._
 
 ## Unconfirmed:
 
-* Godaddy.com (no response via feedback email or tweeting to them directly)
 * [spolehlive-servery.cz](https://www.spolehlive-servery.cz) & [cesky-hosting.cz](https://www.cesky-hosting.cz)  (information via support ticket; planned to ~ autumn 2016)
 
 ## Dedicated Hosting:
