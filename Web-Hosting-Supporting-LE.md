@@ -42,7 +42,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Infomaniak](https://infomaniak.com/) ([Source](https://news.infomaniak.com/en/certificats-ssl-gratuits-chez-infomaniak/))
 * [KLE-Hosting](https://www.kle-hosting.de) ([Source in Germany](https://www.kle-hosting.de/webhosting/))
 * [KeyCDN](https://www.keycdn.com) ([Source](https://www.keycdn.com/blog/free-ssl-certificates/))
-* [KingHost](http://www.kinghost.com.br/) ([Source](http://www.kinghost.com.br/certificado-ssl))
+* [KingHost](http://www.kinghost.com.br/) ([Source in portuguese](http://www.kinghost.com.br/certificado-ssl))
 * [Krystal Hosting](https://krystal.co.uk/)([Source](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920/86))
 * [Level27](https://level27.be) ([Source](https://level27.be/blog/lets-encrypt))
 * [madRooster.com](http://www.madrooster.com/) ([Source](https://twitter.com/madRooster/status/721742100757393410))
