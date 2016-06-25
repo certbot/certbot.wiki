@@ -98,6 +98,7 @@ _This is a community maintained list and does not guarantee implementation._
 ## Planned:
 * [Kinsta](https://kinsta.com/)
 * [Pagely](https://pagely.com/)
+* [pair Networks](https://www.pair.com/) Ability to automate certificate installation is in long-term plans. (via support email)
 * [RAIDBOXES.de](https://raidboxes.de/) / [RAIDBOXES.eu](https://raidboxes.eu/)
 
 ***
