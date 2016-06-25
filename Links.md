@@ -26,6 +26,7 @@ Let's Encrypt recommends the [certbot](https://certbot.eff.org/) client.
 - [GoACME](https://github.com/google/goacme)
 - [hlandau/acme](https://github.com/hlandau/acme)
 - [ericchiang/letsencrypt](https://github.com/ericchiang/letsencrypt)
+- [Coyote](https://git.magnax.ca/magnax/coyote)
 
 ### HAProxy
 
