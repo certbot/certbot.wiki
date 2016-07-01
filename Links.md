@@ -132,6 +132,7 @@ Let's Encrypt recommends the [certbot](https://certbot.eff.org/) client.
 - [Froxlor Server Management Panel](https://www.froxlor.org/)
 - [Mesosphere DCOS](https://mesosphere.com/blog/2016/04/06/lets-encrypt-dcos/)
 - [Virtualmin Web Hosting Control Panel](https://www.virtualmin.com/)
+- [ISPConfig Hosting Control Panel](http://www.ispconfig.org/)
 
 ## Other
 
