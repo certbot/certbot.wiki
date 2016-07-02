@@ -122,17 +122,17 @@ Let's Encrypt recommends the [certbot](https://certbot.eff.org/) client.
 
 ## Projects integrating with Let's Encrypt
 
-- [Caddy](https://caddyserver.com/)
-- [Own-Mailbox](https://www.own-mailbox.com/)
-- [Daplie](https://daplie.com/walnut)
-- [Cloudfleet](https://cloudfleet.io/)
 - [Aerys](https://github.com/kelunik/aerys-acme)
+- [Caddy](https://caddyserver.com/)
 - [CentminMod LEMP Stack](https://community.centminmod.com/posts/20509/)
-- [Mail-in-a-Box](https://mailinabox.email/)
+- [Cloudfleet](https://cloudfleet.io/)
+- [Daplie](https://daplie.com/walnut)
 - [Froxlor Server Management Panel](https://www.froxlor.org/)
-- [Mesosphere DCOS](https://mesosphere.com/blog/2016/04/06/lets-encrypt-dcos/)
-- [Virtualmin Web Hosting Control Panel](https://www.virtualmin.com/)
 - [ISPConfig Hosting Control Panel](http://www.ispconfig.org/)
+- [Mail-in-a-Box](https://mailinabox.email/)
+- [Mesosphere DCOS](https://mesosphere.com/blog/2016/04/06/lets-encrypt-dcos/)
+- [Own-Mailbox](https://www.own-mailbox.com/)
+- [Virtualmin Web Hosting Control Panel](https://www.virtualmin.com/)
 
 ## Other
 
