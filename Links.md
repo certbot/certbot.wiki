@@ -6,10 +6,10 @@ Let's Encrypt recommends the [certbot](https://certbot.eff.org/) client.
 
 ### Bash
 
-- [GetSSL](https://github.com/srvrco/getssl) (bash, also automates certs on remote hosts via ssh) 
 - [acme.sh](https://github.com/Neilpang/acme.sh) (Compatible to bash, dash and sh)
-- [letsencrypt.sh](https://github.com/lukas2511/letsencrypt.sh) (Compatible to bash and zsh)
+- [GetSSL](https://github.com/srvrco/getssl) (bash, also automates certs on remote hosts via ssh) 
 - [gheift/letsencrypt.sh](https://github.com/gheift/letsencrypt.sh)
+- [letsencrypt.sh](https://github.com/lukas2511/letsencrypt.sh) (Compatible to bash and zsh)
 
 ### Browser
 
@@ -22,11 +22,11 @@ Let's Encrypt recommends the [certbot](https://certbot.eff.org/) client.
 ### Go
 
 - [Caddy](https://caddyserver.com)
-- [Lego](https://github.com/xenolf/lego)
+- [Coyote](https://git.magnax.ca/magnax/coyote)
+- [ericchiang/letsencrypt](https://github.com/ericchiang/letsencrypt)
 - [GoACME](https://github.com/google/goacme)
 - [hlandau/acme](https://github.com/hlandau/acme)
-- [ericchiang/letsencrypt](https://github.com/ericchiang/letsencrypt)
-- [Coyote](https://git.magnax.ca/magnax/coyote)
+- [Lego](https://github.com/xenolf/lego)
 
 ### HAProxy
 
@@ -47,51 +47,51 @@ Let's Encrypt recommends the [certbot](https://certbot.eff.org/) client.
 
 ### PHP
 
-- [kelunik/acme-client](https://github.com/kelunik/acme-client)
-- [CertLE](https://github.com/skoerfgen/CertLE)
 - [AcmePHP](https://github.com/acmephp/cli)
-- [LE Manager](https://github.com/analogic/lemanager)
-- [WordPress Plugin](https://github.com/tollmanz/lets-encrypt-wp)
-- [Let's Encrypt for Hiawatha](https://github.com/hsleisink/hiawatha/tree/master/extra/letsencrypt)
+- [CertLE](https://github.com/skoerfgen/CertLE)
 - [concrete5 Plugin](https://www.concrete5.org/marketplace/addons/lets-encrypt)
+- [kelunik/acme-client](https://github.com/kelunik/acme-client)
+- [LE Manager](https://github.com/analogic/lemanager)
+- [Let's Encrypt for Hiawatha](https://github.com/hsleisink/hiawatha/tree/master/extra/letsencrypt)
+- [WordPress Plugin](https://github.com/tollmanz/lets-encrypt-wp)
 
 ### Python
 
-- [No Sudo Client](https://github.com/diafygi/letsencrypt-nosudo)
 - [ACME Tiny](https://github.com/diafygi/acme-tiny)
-- [simp_le](https://github.com/kuba/simp_le)
-- [mail-in-a-box/letsencrypt_simpleclient](https://github.com/mail-in-a-box/letsencrypt_simpleclient)
-- [ManuaLE](https://github.com/veeti/manuale) (Python 3)
 - [Let's ACME](https://github.com/neurobin/letsacme)
 - [letsencryptshell](https://mojzis.com/software/letsencryptshell/)
+- [mail-in-a-box/letsencrypt_simpleclient](https://github.com/mail-in-a-box/letsencrypt_simpleclient)
+- [ManuaLE](https://github.com/veeti/manuale) (Python 3)
+- [No Sudo Client](https://github.com/diafygi/letsencrypt-nosudo)
+- [simp_le](https://github.com/kuba/simp_le)
 
 ### Ruby
 
-- [unixcharles/acme-client](https://github.com/unixcharles/acme-client)
-- [Multi-Server ACME Cert Management Dashboard](https://github.com/myfreeweb/freshcerts)
-- [Let's Encrypt CLI](https://github.com/zealot128/ruby-letsencrypt-cli)
-- [Ruby on Rails Plugin](https://github.com/lgromanowski/letsencrypt-plugin)
 - [Acmesmith, An effective ACME client: Manage keys on the cloud (AWS and more)](https://github.com/sorah/acmesmith)
+- [Let's Encrypt CLI](https://github.com/zealot128/ruby-letsencrypt-cli)
+- [Multi-Server ACME Cert Management Dashboard](https://github.com/myfreeweb/freshcerts)
+- [Ruby on Rails Plugin](https://github.com/lgromanowski/letsencrypt-plugin)
+- [unixcharles/acme-client](https://github.com/unixcharles/acme-client)
 
 ### Windows
 
 - [ACMESharp](https://github.com/ebekker/ACMESharp) (.NET, PowerShell)
-- [letsencrypt-win-simple](https://github.com/Lone-Coder/letsencrypt-win-simple) (.NET)
 - [Certify](https://github.com/webprofusion/Certify) GUI (.NET, WinForms)
-- [oocx/acme.net](https://github.com/oocx/acme.net) (.NET)
 - [kelunik/acme-client](https://github.com/kelunik/acme-client) (PHP)
+- [letsencrypt-win-simple](https://github.com/Lone-Coder/letsencrypt-win-simple) (.NET)
+- [oocx/acme.net](https://github.com/oocx/acme.net) (.NET)
 
 ## Libraries
 
 ### Go
 
-- [Lego](https://github.com/xenolf/lego)
 - [hlandau/acme](https://github.com/hlandau/acme/tree/master/acmeapi)
+- [Lego](https://github.com/xenolf/lego)
 
 ### Java
 
-- [zero11it/acme-client](https://github.com/zero11it/acme-client)
 - [shred/acme4j](https://github.com/shred/acme4j)
+- [zero11it/acme-client](https://github.com/zero11it/acme-client)
 
 ### Node.js
 
