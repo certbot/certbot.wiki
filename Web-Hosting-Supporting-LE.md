@@ -62,7 +62,7 @@ _This is a community maintained list and does not guarantee implementation._
 * [Nucleus.be](https://www.nucleus.be) ([Source](https://www.nucleus.be/en/blog/free-ssl-certificates-for-all-customers/))
 * [Online.net](https://www.online.net/) ([Source](https://community.letsencrypt.org/t/shared-hosting/384/11))
 * [Openminds.be](https://www.openminds.be/) ([Source](https://community.letsencrypt.org/t/web-hosting-who-support-letsencrypt-org/6920/22))
-* [OVH.com](https://www.ovh.com)([Source](https://www.ovh.com/fr/hebergement-web/ssl_mutualise.xml))
+* [OVH.com](https://www.ovh.com) ([Source](https://www.ovh.com/fr/hebergement-web/ssl_mutualise.xml))
 * [Planethoster.net](https://www.planethoster.net/) ([Source](https://forums.planethoster.net/threads/exclusive-free-ssl-to-all-our-customers.4731/#post-17876))
 * [Pressjitsu.com](https://pressjitsu.com/) ([Source](https://pressjitsu.com/blog/ssl-wordpress-letsencrypt/))
 * [Progreso.pl](https://progreso.pl/) ([Source](https://progreso.pl/o_nas/newsroom/#news_78))
