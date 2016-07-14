@@ -4,6 +4,7 @@ _This is a community maintained list and does not guarantee implementation._
 
 ## Web Hosting Providers with Let's Encrypt Support
 
+* [developer.swisscom.com](https://developer.swisscom.com/) ([Source](https://ict.swisscom.ch/2016/05/secure-your-app-with-a-few-clicks/))
 * [34SP.com](https://www.34SP.com) ([Source](https://www.34sp.com/hosting-news/blog/lets-encrypt-free-ssl-certificates/))
 * [a2hosting.com](https://a2hosting.com) ([Source](https://www.a2hosting.com/kb/security/ssl/securing-your-site-with-a-lets-encrypt-ssl-certificate))
 * [Active24.co.uk](https://www.active24.co.uk) ([Source](https://translate.google.com/translate?hl=en&sl=auto&tl=en&u=https%3A%2F%2Fblog.active24.cz%2F2016%2F06%2Fduveryhodne-certifikaty-lets-encrypt-zdarma-ke-kazdemu-linux-hostingu-od-active-24%2F))
