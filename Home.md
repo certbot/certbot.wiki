@@ -1,5 +1,5 @@
 # Welcome to the Certbot wiki!
 
-See https://certbot.eff.org/docs/ for up-to-date documentation.
+This wiki is intended for documentation aimed at Certbot developers.
 
-If you're having a weird problem report it as an [issue](https://github.com/certbot/certbot/issues/new).
+Certbot users should instead go to https://certbot.eff.org/.
