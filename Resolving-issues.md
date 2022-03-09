@@ -32,6 +32,8 @@ PRs should ideally be the minimum unit of change it is reasonable to make, as st
 
 If you know who needs to review it, add them as a reviewer so they get notified. If you don't, don't add any labels or assign anyone, and it will be added the triage list so that whoever is free can take it.
 
+If the PR is going to take some time in review, it may be helpful to others to add the "has pr" label to the issue.
+
 ## Getting reviews
 
 This process can be pretty flexible. You may want to assign and unassign people to the PR to keep track of who has the ball for longer PRs. Feel free to check in with people if they're taking too long to respond; they may have missed a notification.
