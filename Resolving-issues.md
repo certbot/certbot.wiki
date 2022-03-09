@@ -30,7 +30,7 @@ If you need to run the full test suite on the PR, create a new branch named `tes
 
 - [ ] Go to https://github.com/certbot/certbot
 - [ ] Click the "Compare & pull request" button that popped up.
-- [ ] Make sure the description says "Fixes/closes/resolves #ISSUENUM" to associate the PR with the issue
+- [ ] Make sure the description says "Fixes/closes/resolves #ISSUENUM" to [associate the PR](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword) with the issue
 
 If you know who needs to review it, add them as a reviewer so they get notified. If you don't, don't add any labels or assign anyone, and it will be added the triage list so that whoever is free can take it.
 
