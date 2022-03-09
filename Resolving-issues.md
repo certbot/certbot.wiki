@@ -17,12 +17,14 @@ To claim an issue so others can easily see what still needs to be taken, assign 
 - [ ] Pull master `git checkout master && git pull`
 - [ ] Create a new branch `git checkout -b branchname`
 - [ ] Implement PR
-- [ ] Commit changes `git add -A && git commit -m "commit_message"
+- [ ] Commit changes `git add -A && git commit -m "commit_message"`
 - [ ] Push new branch `git push -u origin branchname`
 
 Commits will be squashed, so don't worry about keeping the commit log clean; you can always clean it manually when merging.
 
 PRs should ideally be the minimum unit of change it is reasonable to make, as studies have shown that reviewers miss more bugs in longer PRs. Max 400 lines of changes is a reasonable rule of thumb. Besides, you'll get it approved faster the shorter it is, and who doesn't want that.
+
+If you need to run the full test suite on the PR, create a new branch named `test-branchname` and push it.
 
 ## Creating a PR
 
@@ -37,6 +39,8 @@ If the PR is going to take some time in review, it may be helpful to others to a
 ## Getting reviews
 
 This process can be pretty flexible. You may want to assign and unassign people to the PR to keep track of who has the ball for longer PRs. Feel free to check in with people if they're taking too long to respond; they may have missed a notification.
+
+If you're reviewing a PR from someone without write access and need to check out the branch, the following command will improve your QoL greatly: `git fetch origin pull/NUMBER/head:local-branchname`. You can then checkout the local branch named `local-branchname` and interact with it as usual.
 
 ## Merging a PR
 
