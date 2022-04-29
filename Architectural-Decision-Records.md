@@ -1,13 +1,13 @@
 # Documentation of major architectural changes in Certbot
 
-## ADRs
+## 📓ADRs
 
 <details>
 <summary>Certbot Using Snap Updates</summary>
 
 ```
-Status: Deployed
-Deploy Date: 2020-04
+Status: Deployed 🚀 
+Deploy Date: 2020-04 
 ```
 ## Context and Problem Statement
 
@@ -39,8 +39,8 @@ The standard app delivery model across different operating systems and distros i
 <summary> Certbot Auto Deprecation</summary>
 
 ```
-Status: Deployed
-Deploy Date: December 2020
+Status: Deployed 🚀 
+Deploy Date: December 2020 
 ```
 ## Context and Problem Statement
 
