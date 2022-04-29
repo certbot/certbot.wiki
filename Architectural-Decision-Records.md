@@ -36,7 +36,7 @@ The standard app delivery model across different operating systems and distros i
 
 
 <details>
-<summary> Certbot Auto Deprecation</summary>
+<summary>Certbot Auto Deprecation</summary>
 
 ```
 Status: Deployed 🚀 
