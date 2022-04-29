@@ -9,7 +9,7 @@
 Status: Deployed 🚀 
 Deploy Date: 2020-04 
 ```
-## Context and Problem Statement
+## 📖 Context and Problem Statement
 
 The standard app delivery model across different operating systems and distros is convoluted and often plagued with version problems and support is often needed for older libraries. Creating complexity that is often hard to solve unless the software distributor is directly on the distro's team to urge updates for various packaging types.
 
@@ -42,7 +42,7 @@ The standard app delivery model across different operating systems and distros i
 Status: Deployed 🚀 
 Deploy Date: December 2020 
 ```
-## Context and Problem Statement
+## 📖 Context and Problem Statement
 
 The standard app delivery model across different operating systems and distros is convoluted and often plagued with version problems and it became infeasible for our small team to maintain. It's a custom, self-updating shell script that tries to support all popular UNIX OSes. Keeping this script working in all the different environments out there and the changes being made to them was just too much work.
 
