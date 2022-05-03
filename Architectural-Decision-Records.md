@@ -2,14 +2,15 @@
 
 ## 📓ADRs
 
+### 📖 Certbot 2.0 using ECDSA by Default
 <details>
-<summary>Certbot 2.0 using ECDSA by Default</summary>
+<summary>ADR</summary>
 
 ```
 Status: Pending 🚀 
 Deploy Date: TBD
 ```
-## 📖 Context
+## Context
 
 Certbot will be switching to issuing ECDSA (secp256r1) certificates by default. This will happen in the release of Certbot 2.0.
 
@@ -57,14 +58,15 @@ The following was addressed prior to decision to release:
 * [Github Issue](https://github.com/certbot/certbot/issues/9263)
 </details>
 
+### 📖 Certbot Using Snap Updates
 <details>
-<summary>Certbot Using Snap Updates</summary>
+<summary>ADR</summary>
 
 ```
 Status: Deployed 🚀 
 Deploy Date: 2020-04 
 ```
-## 📖 Context and Problem Statement
+## Context and Problem Statement
 
 The standard app delivery model across different operating systems and distros is convoluted and often plagued with version problems and support is often needed for older libraries. Creating complexity that is often hard to solve unless the software distributor is directly on the distro's team to urge updates for various packaging types.
 
@@ -90,14 +92,15 @@ The standard app delivery model across different operating systems and distros i
 </details>
 
 
+### 📖 Certbot Auto Deprecation
 <details>
-<summary>Certbot Auto Deprecation</summary>
+<summary>ADR</summary>
 
 ```
 Status: Deployed 🚀 
 Deploy Date: December 2020 
 ```
-## 📖 Context and Problem Statement
+##  Context and Problem Statement
 
 The standard app delivery model across different operating systems and distros is convoluted and often plagued with version problems and it became infeasible for our small team to maintain. It's a custom, self-updating shell script that tries to support all popular UNIX OSes. Keeping this script working in all the different environments out there and the changes being made to them was just too much work.
 
