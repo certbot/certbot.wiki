@@ -3,6 +3,61 @@
 ## 📓ADRs
 
 <details>
+<summary>Certbot 2.0 using ECDSA by Default</summary>
+
+```
+Status: Pending 🚀 
+Deploy Date: TBD
+```
+## 📖 Context
+
+Certbot will be switching to issuing ECDSA (secp256r1) certificates by default. This will happen in the release of Certbot 2.0.
+
+## Decision Drivers
+
+ECDSA is widely supported in modern web software. Compatibility is no longer a concern, we feel this is the right time to make ECDSA the default certificate type to help people get the security and performance benefits offered by ECDSA.
+
+## Decision Outcome
+
+* Existing certificates will not be affected.
+* Renewing an existing certificate using `certbot renew` (including via Certbot’s cron jobs, timers and scheduled tasks) will preserve the existing key type.
+* Renewing/replacing an existing certificate with `certbot certonly/run` will preserve the existing key type if running non-interactively and prompt the user to confirm the key type if running interactively.
+
+### Consequences and Concerns
+
+The following was addressed prior to decision to release:
+* Breaking changes that could occur with existing certificates
+* Renewing an existing certificate using `certbot renew` (including via Certbot’s cron jobs, timers and scheduled tasks) will preserve the existing key type.
+* Renewing/replacing an existing certificate with `certbot certonly/run` will preserve the existing key type if running non-interactively and prompt the user to confirm the key type if running interactively.
+
+### Other Changes Addressed with Certbot 2.0
+
+**acme API Changes**
+
+    - acme.client.Client, acme.client.BackwardsCompatibleClientV2, and acme.magic_typing will be removed.
+
+**certbot API Changes**
+
+    - Certbot’s zope based interfaces in certbot.interfaces will be removed in favor of the abc based interfaces found in the same module.
+    - The attributes FileDisplay, NoninteractiveDisplay, SIDE_FRAME, input_with_timeout, separate_list_input, summarize_domain_list, WIDTH, HELP, and ESC from certbot.display.util will be removed.
+    - certbot.crypto_util.init_save_csr, certbot.crypto_util.init_save_key, and certbot.compat.misc.execute_command will be removed in favor of certbot.crypto_util.generate_csr, certbot.crypto_util.generate_key, and certbot.compat.misc.execute_command_status respectively.
+    - certbot.tests.util.patch_get_utility, certbot.tests.util.patch_get_utility_with_stdout, and certbot.util.get_strict_version will be removed.
+    - Functions in certbot.tests.util were previously using the third party mock module if it was available for backwards compatibiliy. This behavior will be removed and unittest.mock from the standard library will always be used instead.
+
+**certbot UI Changes**
+
+    - Certbot will drop support for versions of ACME from before the RFC 8555 standard.
+    - Our Apache plugin will no longer support Apache 2.2 which reached its end-of-life in 2018.
+    - When Certbot was first released, 3rd party plugins names had to have the format dist_name:plugin_name instead of just plugin_name both on the CLI and in configuration files. Certbot has accepted the shorter plugin_name version for a while now and support for the format dist_name:plugin_name will be dropped.
+
+
+### Links for Further Context
+
+* [Community announcement](https://community.letsencrypt.org/t/ecdsa-certificates-by-default-and-other-upcoming-changes-in-certbot-2-0/177013)
+* [Github Issue](https://github.com/certbot/certbot/issues/9263)
+</details>
+
+<details>
 <summary>Certbot Using Snap Updates</summary>
 
 ```
