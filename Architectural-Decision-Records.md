@@ -6,7 +6,7 @@ Documentation of major architectural changes in Certbot
 <summary>ADR</summary>
 
 ```
-Status: Pending 🚀 
+Status: Deployed🚀 
 Deploy Date: TBD
 ```
 **Context**
