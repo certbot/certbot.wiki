@@ -7,7 +7,7 @@ Documentation of major architectural changes in Certbot
 
 ```
 Status: Deployed🚀 
-Deploy Date: TBD
+Deploy Date: 2022-11-21
 ```
 **Context**
 
@@ -54,7 +54,18 @@ The following was addressed prior to decision to release:
 **Links for Further Context**
 
 * [Community announcement](https://community.letsencrypt.org/t/ecdsa-certificates-by-default-and-other-upcoming-changes-in-certbot-2-0/177013)
+* [Release Announcement](https://community.letsencrypt.org/t/certbot-2-0-0-release/188240)
 * [Github Issue](https://github.com/certbot/certbot/issues/9263)
+
+**Roadmap**
+Certbot 2.0 Checklist
+- [x] Community Announcement
+- [x] ADR
+- [x] 2.0 branch created (after feature branches are)
+- [x] Complete PR review on all feature branches on 2.0
+- [x] Nightly and Beta snap channel for public testing
+- [x] Move to stable - 2.0 [Docker and Pypi first, then Progressive Release in Snap]
+
 </details>
 
 ### 📖 Certbot Using Snap Updates
