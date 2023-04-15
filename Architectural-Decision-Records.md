@@ -132,4 +132,5 @@ While we do not recommend this, if certbot-auto was working for you, it's possib
 * [Architecture Update: SNAPS](https://community.letsencrypt.org/t/certbot-snap-updates/130301)
 </details>
 
-[template_ADR.md](https://github.com/certbot/certbot/files/11237991/template_ADR.md)
+[ADR Template](https://github.com/certbot/certbot/files/11237996/template_ADR.md)
+
