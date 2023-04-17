@@ -29,7 +29,6 @@ The following was addressed prior to decision to release:
 * Breaking changes that could occur with existing certificates
 * Renewing an existing certificate using `certbot renew` (including via Certbot’s cron jobs, timers and scheduled tasks) will preserve the existing key type.
 * Renewing/replacing an existing certificate with `certbot certonly/run` will preserve the existing key type if running non-interactively and prompt the user to confirm the key type if running interactively.
-* [Certbot 2.0 Plugin Compatibility](https://github.com/certbot/certbot/wiki/Certbot-v2.x-Plugin-Compatibility)
 
 **Other Changes Addressed with Certbot 2.0**
 
@@ -66,6 +65,10 @@ Certbot 2.0 Checklist
 - [x] Complete PR review on all feature branches on 2.0
 - [x] Nightly and Beta snap channel for public testing
 - [x] Move to stable - 2.0 [Docker and Pypi first, then Progressive Release in Snap]
+
+**Post Release Notes**
+- [Certbot 2.0 Plugin Compatibility](https://github.com/certbot/certbot/wiki/Certbot-v2.x-Plugin-Compatibility)
+- 
 
 </details>
 
