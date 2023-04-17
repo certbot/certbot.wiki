@@ -68,7 +68,7 @@ Certbot 2.0 Checklist
 
 **Post Release Notes**
 - [Certbot 2.0 Plugin Compatibility](https://github.com/certbot/certbot/wiki/Certbot-v2.x-Plugin-Compatibility)
-- 
+- [Certbot 2.x renew incorrectly changes key type to ECDSA if key_type is absent from renewal conf](https://github.com/certbot/certbot/issues/9635)
 
 </details>
 
