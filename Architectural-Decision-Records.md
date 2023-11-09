@@ -1,6 +1,54 @@
 # 📓ADRs
 Documentation of major architectural changes in Certbot
 
+### 📖 Certbot Discontinuing Windows Support
+<details>
+<summary>ADR</summary>
+
+```
+Status: Pending
+Date: 2024-06-02
+```
+**Context**
+
+The level of Windows support for Certbot varies depending on the core team's capacity to enhance and rectify issues with the Windows installer. Presently, Windows support is classified as Beta. This designation allows us the flexibility to deliberate on whether to sustain support long term, given the current resource constraints.
+
+**Decision Drivers**
+
+If we chose to maintain support for the Windows installer, we would be providing an installer with certain issues specific to Windows that may take significant time to address.
+
+**Off Ramps for Windows Users**
+
+We understand that it could be cumbersome to switch certificate management software. Below are options that are already highly popular for Windows users utilizing Let's Encrypt certificates. All options in most cases support automatically configuring the web server.
+
+Options:
+
+1. [Certify Certificate Manager](https://certifytheweb.com/)
+2. [win-acme](https://www.win-acme.com/)
+3. [WLS2](https://learn.microsoft.com/en-us/windows/wsl/install) with the [Certbot Snap distribution](https://community.letsencrypt.org/t/certbot-snap-updates/130301). With [systemd](https://devblogs.microsoft.com/commandline/systemd-support-is-now-available-in-wsl/) officially supported in WSL2. This is also a possible route now.
+
+**Related Github Issues:**
+
+- [Hooks on Windows unable to locate executables in PATH if .exe omitted](https://github.com/certbot/certbot/issues/8215)
+- [Windows renew task created for groups "Administrators" results in multiple concurrent executions](https://github.com/certbot/certbot/issues/9446)
+- [hooks: investigate decoding errors in subprocess code](https://github.com/certbot/certbot/issues/9171) and related [community note](https://community.letsencrypt.org/t/using-certbot-renew-with-pre-posthook-in-windows-10-shows-error/169591?u=_az)
+
+**Decision Outcome**
+
+Discontinue Windows beta program and provide users options to migrate to different ACME clients.
+
+**Consequences and Concerns**
+
+> What happens to users that currently use the Windows installer?
+
+All alternative options in most cases support automatically configuring the web server. And if manually configured, users would need to obtain certificates using the new ACME software and then update the paths in their web server config to use those certificates rather than the certificates managed by Certbot.
+ 
+**Links for Further Context**
+
+* [Community announcement](https://community.letsencrypt.org/t/certbot-discontinuing-windows-beta-support-in-2024/208101)
+
+</details>
+
 ### 📖 Certbot 2.0 using ECDSA by Default
 <details>
 <summary>ADR</summary>
