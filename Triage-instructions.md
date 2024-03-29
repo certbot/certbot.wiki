@@ -41,6 +41,7 @@ With that in mind, I’d like to encourage everyone to get outside their comfort
 #### Who to ask for help
 
 * Erica knows Nginx, storage, and cert management best
+* Will knows about packaging, tooling, and testing
 * Adrien knows Windows, Docker, and our CI setup best
 * Brad knows a bit about everything
 
