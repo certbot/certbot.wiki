@@ -185,8 +185,6 @@ While we do not recommend this, if certbot-auto was working for you, it's possib
 </details>
 
 ### 🐍 Certbot 3.0 Python Upgrade
-<details>
-<summary>ADR</summary>
 
 ```
 Status:  Pending
@@ -239,8 +237,6 @@ There may be potential breakages if plugins do not do proper update sequences or
 **Roadmap**
 =Checklist
 - [ ]
-
-</details>
 
 [ADR Template](https://github.com/certbot/certbot/files/11237996/template_ADR.md)
 
