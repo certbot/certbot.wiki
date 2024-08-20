@@ -193,6 +193,7 @@ Status:  Pending
 Deploy Date: 
 ```
 **Context**
+
 In October 2024, Python 3.8 will reach its end-of-life (see https://devguide.python.org/versions/#supported-versions). We need to migrate our snaps to a newer version of Python.
 
 Core snap that Certbot is based on needs to upgraded. The latest version is core24, so we're going with that for longevity. We will want to notify third party snaps to make changes as well. 
