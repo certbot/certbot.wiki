@@ -188,7 +188,7 @@ While we do not recommend this, if certbot-auto was working for you, it's possib
 
 ```
 Status:  Pending
-Deploy Date: 
+Deploy Date: October 1st
 ```
 **Context**
 
@@ -202,7 +202,7 @@ They can release their snaps to a version higher than Certbot's, and their users
 
 - [ ] Ensure snapcraft --version is at least 8.3
 
-- [ ] In your setup.py, change version to be 3.0.0 (though 2.12.0 and higher should work, assuming certbot makes no interim releases). If your plugin is released before certbot 3.0.0, your users will continue to use your last version until certbot 3.0.0 is released, so you should aim to release your plugin before certbot 3.0.0 is released. If your plugin is released after certbot 3.0.0, it will probably break. Certbot plans to release 3.0.0 on INSERT DATE HERE.
+- [ ] In your setup.py, change version to be 3.0.0 (though 2.12.0 and higher should work, assuming certbot makes no interim releases). If your plugin is released before certbot 3.0.0, your users will continue to use your last version until certbot 3.0.0 is released, so you should aim to release your plugin before certbot 3.0.0 is released. If your plugin is released after certbot 3.0.0, it will probably break.
 
 - [ ] Follow one of these instructions for updating `snapcraft.yaml`:
 1. If you are using `generate_dnsplugins_snapcraft.sh`, grab the latest from [github](https://github.com/certbot/certbot/blob/master/tools/snap/generate_dnsplugins_snapcraft.sh) and run it again.
