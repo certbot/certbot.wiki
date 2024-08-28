@@ -1,6 +1,57 @@
 # 📓ADRs
 Documentation of major architectural changes in Certbot
 
+### 🐍 Certbot 3.0 Python Upgrade
+
+```
+Status:  Pending
+Deploy Date: October 1st
+```
+**Context**
+
+In October 2024, Python 3.8 will reach its end-of-life (see https://devguide.python.org/versions/#supported-versions). We need to migrate our snaps to a newer version of Python.
+
+Core snap that Certbot is based on needs to upgraded. The latest version is core24, so we're going with that for longevity. We will want to notify third party snaps to make changes as well. 
+
+They can release their snaps to a version higher than Certbot's, and their users will not be upgraded until the matching (or greater) version of Certbot is released. They should do this as otherwise including these changes will break their plugins. A longer explanation of this is included at the bottom of this entry.
+
+### Third Party Plugins Update Checklist
+
+- [ ] 1. Ensure `snapcraft --version` is at least 8.3
+
+- [ ] 2. In your `setup.py`, change version to be 3.0.0 (though 2.12.0 and higher should work, assuming Certbot makes no interim releases).
+
+- [ ] 3. Follow one of these instructions for updating `snapcraft.yaml`:
+1. If you are using `generate_dnsplugins_snapcraft.sh`, grab the latest from [github](https://github.com/certbot/certbot/blob/master/tools/snap/generate_dnsplugins_snapcraft.sh) and run it again.
+2. If you are manually editing your `snapcraft.yaml ` file, make the changes to `tools/snap/generate_dnsplugins_snapcraft.sh` shown in [this commit](https://github.com/certbot/certbot/commit/c3c587001faa516ee375ad52cb95cbdecacb4a25), or similar. Migration guides can be found for [core20 to core22](https://snapcraft.io/docs/migrate-core22), and [core22 to core24](https://snapcraft.io/docs/migrate-core24).
+
+- [ ] 4. Follow one of these instructions for building the snap:
+1. If you are running `snapcraft remote-build`, note that the `--build-id` flag is not used, and that the command must be run from the main directory of a git repo.
+2. If you are running certbot's `build_remote.py` script, you should be able to use it as before.
+3. If you are manually building the snap, remove `sudo /snap/bin/lxd.migrate -yes` from your `lxd` setup instructions. You may need to be on ubuntu 24 to build it properly.
+
+To test against Certbot with these changes implemented, use the edge channel: `sudo snap install certbot --edge --classic`. The version in that channel is `2.12.0.dev0`, so setting your version to `2.12.0.dev0` temporarily (or lower) will allow it be installed for testing. After testing, be sure to bump your released version as mentioned in step 2.
+
+
+Although no other changes should be necessary, see [this PR](https://github.com/certbot/certbot/pull/9956/) for all changes made to migrate certbot to `core24/python3.12`.
+
+**Decision Drivers**
+
+Python 3.8 is approaching EoL in October and we needed to have a framework to do updates for third-party plugins
+
+**Decision Outcome**
+
+Utilize the current post-refresh hook architecture and upgrade the Certbot core Snap.
+
+**Consequences and Concerns**
+
+There may be potential breakages if plugins do not do proper update sequences or have a different architecture that is not supported by Certbot.
+
+**Links for Further Context**
+
+* https://github.com/certbot/certbot/pull/9956
+* https://github.com/certbot/certbot/issues/9872
+
 ### 📖 Certbot Discontinuing Windows Support
 <details>
 <summary>ADR</summary>
@@ -183,57 +234,6 @@ While we do not recommend this, if certbot-auto was working for you, it's possib
 * [Instructions](https://certbot.eff.org/instructions)
 * [Architecture Update: SNAPS](https://community.letsencrypt.org/t/certbot-snap-updates/130301)
 </details>
-
-### 🐍 Certbot 3.0 Python Upgrade
-
-```
-Status:  Pending
-Deploy Date: October 1st
-```
-**Context**
-
-In October 2024, Python 3.8 will reach its end-of-life (see https://devguide.python.org/versions/#supported-versions). We need to migrate our snaps to a newer version of Python.
-
-Core snap that Certbot is based on needs to upgraded. The latest version is core24, so we're going with that for longevity. We will want to notify third party snaps to make changes as well. 
-
-They can release their snaps to a version higher than Certbot's, and their users will not be upgraded until the matching (or greater) version of Certbot is released. They should do this as otherwise including these changes will break their plugins. A longer explanation of this is included at the bottom of this entry.
-
-### Third Party Plugins Update Checklist
-
-- [ ] 1. Ensure `snapcraft --version` is at least 8.3
-
-- [ ] 2. In your `setup.py`, change version to be 3.0.0 (though 2.12.0 and higher should work, assuming Certbot makes no interim releases).
-
-- [ ] 3. Follow one of these instructions for updating `snapcraft.yaml`:
-1. If you are using `generate_dnsplugins_snapcraft.sh`, grab the latest from [github](https://github.com/certbot/certbot/blob/master/tools/snap/generate_dnsplugins_snapcraft.sh) and run it again.
-2. If you are manually editing your `snapcraft.yaml ` file, make the changes to `tools/snap/generate_dnsplugins_snapcraft.sh` shown in [this commit](https://github.com/certbot/certbot/commit/c3c587001faa516ee375ad52cb95cbdecacb4a25), or similar. Migration guides can be found for [core20 to core22](https://snapcraft.io/docs/migrate-core22), and [core22 to core24](https://snapcraft.io/docs/migrate-core24).
-
-- [ ] 4. Follow one of these instructions for building the snap:
-1. If you are running `snapcraft remote-build`, note that the `--build-id` flag is not used, and that the command must be run from the main directory of a git repo.
-2. If you are running certbot's `build_remote.py` script, you should be able to use it as before.
-3. If you are manually building the snap, remove `sudo /snap/bin/lxd.migrate -yes` from your `lxd` setup instructions. You may need to be on ubuntu 24 to build it properly.
-
-To test against Certbot with these changes implemented, use the edge channel: `sudo snap install certbot --edge --classic`. The version in that channel is `2.12.0.dev0`, so setting your version to `2.12.0.dev0` temporarily (or lower) will allow it be installed for testing. After testing, be sure to bump your released version as mentioned in step 2.
-
-
-Although no other changes should be necessary, see [this PR](https://github.com/certbot/certbot/pull/9956/) for all changes made to migrate certbot to `core24/python3.12`.
-
-**Decision Drivers**
-
-Python 3.8 is approaching EoL in October and we needed to have a framework to do updates for third-party plugins
-
-**Decision Outcome**
-
-Utilize the current post-refresh hook architecture and upgrade the Certbot core Snap.
-
-**Consequences and Concerns**
-
-There may be potential breakages if plugins do not do proper update sequences or have a different architecture that is not supported by Certbot.
-
-**Links for Further Context**
-
-* https://github.com/certbot/certbot/pull/9956
-* https://github.com/certbot/certbot/issues/9872
 
 [ADR Template](https://github.com/certbot/certbot/files/11237996/template_ADR.md)
 
