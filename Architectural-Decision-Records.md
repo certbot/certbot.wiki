@@ -22,7 +22,7 @@ They can release their snaps to a version higher than Certbot's, and their users
 - [ ] 2. In your `setup.py`, change version to be 3.0.0 (though 2.12.0 and higher should work, assuming Certbot makes no interim releases).
 
 - [ ] 3. Follow one of these instructions for updating `snapcraft.yaml`:
-1. If you are using `generate_dnsplugins_snapcraft.sh`, grab the latest from [github](https://github.com/certbot/certbot/blob/master/tools/snap/generate_dnsplugins_snapcraft.sh) and run it again.
+1. If you are using `generate_dnsplugins_snapcraft.sh`, grab the latest from [github](https://github.com/certbot/certbot/blob/main/tools/snap/generate_dnsplugins_snapcraft.sh) and run it again.
 2. If you are manually editing your `snapcraft.yaml ` file, make the changes to `tools/snap/generate_dnsplugins_snapcraft.sh` shown in [this commit](https://github.com/certbot/certbot/commit/c3c587001faa516ee375ad52cb95cbdecacb4a25), or similar. Migration guides can be found for [core20 to core22](https://snapcraft.io/docs/migrate-core22), and [core22 to core24](https://snapcraft.io/docs/migrate-core24).
 
 - [ ] 4. Follow one of these instructions for building the snap:
