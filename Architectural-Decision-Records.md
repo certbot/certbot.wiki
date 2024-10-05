@@ -5,7 +5,7 @@ Documentation of major architectural changes in Certbot
 
 ```
 Status:  Pending
-Deploy Date: October 1st
+Deploy Date: October (date TBD by snap plugin percentages of updates)
 ```
 **Context**
 
