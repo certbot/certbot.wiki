@@ -15,7 +15,7 @@ Core snap that Certbot is based on needs to upgraded. The latest version is core
 
 They can release their snaps to a version higher than Certbot's, and their users will not be upgraded until the matching (or greater) version of Certbot is released. They should do this as otherwise including these changes will break their plugins. A longer explanation of this is included at the bottom of this entry.
 
-### Third Party Plugins Update Checklist
+**Third Party Plugins Update Checklist**
 
 - [ ] 1. Ensure `snapcraft --version` is at least 8.3
 
