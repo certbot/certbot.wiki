@@ -4,8 +4,8 @@ Documentation of major architectural changes in Certbot
 ### 🐍 Certbot 3.0 Python Upgrade
 
 ```
-Status:  Pending
-Deploy Date: October (date TBD by snap plugin percentages of updates)
+Status:  Deployed
+Deploy Date: 2024-11-05
 ```
 **Context**
 
