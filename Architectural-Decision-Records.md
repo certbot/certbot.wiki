@@ -52,6 +52,12 @@ There may be potential breakages if plugins do not do proper update sequences or
 * https://github.com/certbot/certbot/pull/9956
 * https://github.com/certbot/certbot/issues/9872
 
+**Post 3.0 Github Issues:**
+* https://github.com/certbot/certbot/issues/9967
+* https://github.com/certbot/certbot/issues/10055
+* https://github.com/certbot/certbot/issues/10047
+* https://github.com/certbot/certbot/issues/10044
+
 ### 📖 Certbot Discontinuing Windows Support
 <details>
 <summary>ADR</summary>
