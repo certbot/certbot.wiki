@@ -4,7 +4,7 @@ Documentation of major architectural changes in Certbot
 ### 🐍 Certbot 3.0 Python Upgrade
 
 ```
-Status:  Deployed
+Status: Deployed
 Deploy Date: 2024-11-05
 ```
 **Context**
