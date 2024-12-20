@@ -6,8 +6,7 @@ Below is guidance and tips for how to triage effectively. If you have any questi
 
 On Certbot's repositories:
 
- - [ ] Tag any incoming issues.
- - [ ] Tag and assign any incoming PRs.
+ - [ ] Tag and assign any incoming issues and PRs.
  - [ ] Respond to any new [mentions](https://community.letsencrypt.org/g/certbot-devs/activity/mentions) or [messages](https://community.letsencrypt.org/g/certbot-devs/messages/inbox) to certbot-devs.
  - [ ] Check the state of the PRs you have assigned to you. This could include a nice ping (“I’ll get to this later!”) just to let the other party know you haven’t abandoned it.
  - [ ] Check the state of any issues you have assigned to you.
