@@ -11,7 +11,7 @@ On Certbot's repositories:
  - [ ] Check the state of the PRs you have assigned to you. This could include a nice ping (“I’ll get to this later!”) just to let the other party know you haven’t abandoned it.
  - [ ] Check the state of any issues you have assigned to you.
 
-You can find all unlabeled and unassigned issues and PRs on Certbot's repositories at https://github.com/issues?q=is%3Aopen+no%3Alabel+no%3Aassignee+user%3Acertbot+repo%3AEFForg%2Fsphinx_rtd_theme.
+You can find all unlabeled and unassigned issues and PRs on Certbot's repositories at https://github.com/issues?q=is%3Aopen+no%3Alabel+no%3Aassignee+user%3Acertbot
 
 On the Certbot repository, issues and pull requests should be given a [priority label](https://github.com/certbot/certbot/labels?q=priority).
 
