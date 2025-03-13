@@ -63,7 +63,7 @@ There may be potential breakages if plugins do not do proper update sequences or
 <summary>ADR</summary>
 
 ```
-Status: Pending
+Status: Complete
 Date: 2024-06-02
 ```
 **Context**
