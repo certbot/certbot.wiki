@@ -1,7 +1,50 @@
 # 📓ADRs
 Documentation of major architectural changes in Certbot
 
+### Update to Certbot's Version Policy and End of Life Support on Previous Major Versions
+
+```
+Status:  Pending
+Decision Date: 2025-03-06
+```
+**Context**
+
+Certbot, starting last year, began to be more aggressive with our major version release schedule [`v1.0.0,v2.0.0`,...]. This was enabled, in part, by our ability to enable progressive testing and introduce breaking changes in a gradual manner, and daily testing of the code base. We also never officially had a written release policy on major Certbot versions, making it unclear how long we could or even should support previous major releases.
+
+**Decision Drivers**
+
+Backporting for major versions is a difficut and team consuming effort that prevents us from a stable engineering cycle for releases of new major versions. Hindering progress on the project that should have more of our focus on improvments and innovations for Certbot.
+
+**Decision Outcome**
+
+With this more aggressive and modern schedule, we are no longer supporting Certbot `2.0` with the pending release of `4.0`. 
+
+A potential Certbot `3.#.x` release will recieve an observation period after `4.0`'s release, but _only_ for critical bugs introduced by `v4.0.0`. 
+
+If there are no observed critical breakages that come up that warrant a `3.#.[x]` backport release, we will move forward with no plans to backport to `3.#.x`.
+
+**Consequences and Concerns**
+
+The most obvious concern is leaving users behind who rely on previous major versions still. Up until this point we have backported previous releases and dropped `1.0` completely. It is getting strenuous to backport to major releases, and we need to consider most of our users who have updated their Certbot versions and are waiting on new features. Especially in 2025, where more features for shorter-lived certificates to be possible in Certbot.
+
+
+**Links for Further Context**
+
+* [2.11 backport: require josepy<2.0 for acme](https://github.com/certbot/certbot/pull/10197)
+* [Add progressive release tooling](https://github.com/certbot/certbot/pull/9532)
+
+**Roadmap**
+- [ ] Set Support Matrix in [`SECURITY.md`](https://github.com/certbot/certbot/security/policy)
+- [ ] Certbot `2.0` no longer supported with `4.0`
+- [ ] Certbot `3.#.x` release observation period
+- [ ] Certbot `5.0` Planning/ `3.#.x` observation evaluation
+- [ ] Certbot `5.0` release/`3.0` no longer supported/Certbot `4.#.x` release observation period.
+
+    ...
+
 ### 🐍 Certbot 3.0 Python Upgrade
+<details>
+<summary>ADR</summary>
 
 ```
 Status: Deployed
@@ -57,6 +100,7 @@ There may be potential breakages if plugins do not do proper update sequences or
 * https://github.com/certbot/certbot/issues/10055
 * https://github.com/certbot/certbot/issues/10047
 * https://github.com/certbot/certbot/issues/10044
+</details>
 
 ### 📖 Certbot Discontinuing Windows Support
 <details>
