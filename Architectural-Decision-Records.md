@@ -19,7 +19,7 @@ Backporting for major versions is a difficut and team consuming effort that prev
 
 With this more aggressive and modern schedule, we are no longer supporting Certbot `2.0` with the pending release of `4.0`. 
 
-A potential Certbot `3.#.x` release will recieve an observation period after `4.0`'s release, but _only_ for critical bugs introduced by `v4.0.0`. 
+A potential Certbot `3.#.[#]` release will recieve an observation period after `4.0`'s release, but _only_ for critical bugs introduced by `v4.0.0`. 
 
 If there are no observed critical breakages that come up that warrant a `3.#.[x]` backport release, we will move forward with no plans to backport to `3.#.x`.
 
@@ -36,9 +36,9 @@ The most obvious concern is leaving users behind who rely on previous major vers
 **Roadmap**
 - [ ] Set Support Matrix in [`SECURITY.md`](https://github.com/certbot/certbot/security/policy)
 - [ ] Certbot `2.0` no longer supported with `4.0`
-- [ ] Certbot `3.#.x` release observation period
-- [ ] Certbot `5.0` Planning/ `3.#.x` observation evaluation
-- [ ] Certbot `5.0` release/`3.0` no longer supported/Certbot `4.#.x` release observation period.
+- [ ] Certbot `3.#.[#]` release observation period
+- [ ] Certbot `5.0` Planning/ `3.#.[#]` observation evaluation
+- [ ] Certbot `5.0` release/`3.[#].x` no longer supported/Certbot `4.#.[#]` release observation period.
 
     ...
 
