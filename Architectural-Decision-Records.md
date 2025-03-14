@@ -1,7 +1,7 @@
 # 📓ADRs
 Documentation of major architectural changes in Certbot
 
-### Update to Certbot's Version Policy and End of Life Support on Previous Major Versions
+### 📖Update to Certbot's Version Policy and End of Life Support on Previous Major Versions
 
 ```
 Status:  Pending
