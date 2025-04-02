@@ -13,20 +13,19 @@ Certbot, starting last year, began to be more aggressive with our major version 
 
 **Decision Drivers**
 
-Backporting for major versions is a difficut and team consuming effort that prevents us from a stable engineering cycle for releases of new major versions. Hindering progress on the project that should have more of our focus on improvments and innovations for Certbot.
+Back-porting for major versions is a difficult and team consuming effort that prevents us from a stable engineering cycle for releases of new major versions. Hindering progress on the project that should have more of our focus on improvements and innovations for Certbot.
 
 **Decision Outcome**
 
 With this more aggressive and modern schedule, we are no longer supporting Certbot `2.0` with the pending release of `4.0`. 
 
-A potential Certbot `3.#.[#]` release will recieve an observation period after `4.0`'s release, but _only_ for critical bugs introduced by `v4.0.0`. 
+A potential Certbot `3.#.[#]` release will receive an observation period after `4.0`'s release. At the team's discretion we will review critical bugs introduced by `v4.0.0`. Back porting will only be done if the team decides it.
 
-If there are no observed critical breakages that come up that warrant a `3.#.[x]` backport release, we will move forward with no plans to backport to `3.#.x`.
+Moving forward, each major version update will be done this way.
 
 **Consequences and Concerns**
 
-The most obvious concern is leaving users behind who rely on previous major versions still. Up until this point we have backported previous releases and dropped `1.0` completely. It is getting strenuous to backport to major releases, and we need to consider most of our users who have updated their Certbot versions and are waiting on new features. Especially in 2025, where more features for shorter-lived certificates to be possible in Certbot.
-
+The most obvious concern is leaving users behind who rely on previous major versions still. Up until this point we have back-ported few previous releases and dropped `1.0` completely. It is getting strenuous to back-port to major releases. Especially in 2025, where more features for shorter-lived certificates to be possible in Certbot and more frequent cadence for major releases.
 
 **Links for Further Context**
 
