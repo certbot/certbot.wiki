@@ -1,5 +1,5 @@
 # 📓ADRs
-Documentation of major architectural changes in Certbot
+Documentation of major architectural (and sometimes policy) changes in Certbot
 
 ### 📖 Update to Certbot's Version Policy and End of Life Support on Previous Major Versions
 
