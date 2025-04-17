@@ -13,7 +13,7 @@ Certbot, starting last year, began to be more aggressive with our major version 
 
 **Decision Drivers**
 
-Back-porting for major versions is a difficult and team consuming effort that prevents us from a stable engineering cycle for releases of new major versions. Hindering progress on the project that should have more of our focus on improvements and innovations for Certbot.
+Back-porting for major versions is a difficult and a team consuming effort that prevents us from a stable engineering cycle for releases of new major versions. Hindering progress on the project that should have more of our focus on improvements and innovations for Certbot.
 
 **Decision Outcome**
 
