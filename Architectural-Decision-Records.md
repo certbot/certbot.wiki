@@ -4,7 +4,7 @@ Documentation of major architectural (and sometimes policy) changes in Certbot
 ### 📖 Update to Certbot's Version Policy and End of Life Support on Previous Major Versions
 
 ```
-Status:  Pending
+Status:  Established
 Decision Date: 2025-03-06
 ```
 **Context**
@@ -33,10 +33,10 @@ The most obvious concern is leaving users behind who rely on previous major vers
 * [Add progressive release tooling](https://github.com/certbot/certbot/pull/9532)
 
 **Roadmap**
-- [ ] Set Support Matrix in [`SECURITY.md`](https://github.com/certbot/certbot/security/policy)
+- [x] Set Support Matrix in [`SECURITY.md`](https://github.com/certbot/certbot/security/policy)
 - [x] Certbot `2.0` no longer supported with `4.0`
-- [ ] Certbot `3.#.[#]` release observation period
-- [ ] Certbot `5.0` Planning/ `3.#.[#]` observation evaluation
+- [x] Certbot `3.#.[#]` release observation period
+- [x] Certbot `5.0` Planning/ `3.#.[#]` observation evaluation
 - [ ] Certbot `5.0` release/`3.[#].x` no longer supported/Certbot `4.#.[#]` release observation period.
 
     ...
