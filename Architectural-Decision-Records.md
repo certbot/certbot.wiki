@@ -43,7 +43,7 @@ The most obvious concern is leaving users behind who rely on previous major vers
 
 ### 🐍 Certbot 3.0 Python Upgrade
 <details>
-<summary>ADR</summary>
+<summary>Details</summary>
 
 ```
 Status: Deployed
@@ -103,7 +103,7 @@ There may be potential breakages if plugins do not do proper update sequences or
 
 ### 📖 Certbot Discontinuing Windows Support
 <details>
-<summary>ADR</summary>
+<summary>Details</summary>
 
 ```
 Status: Complete
@@ -151,7 +151,7 @@ All alternative options in most cases support automatically configuring the web 
 
 ### 📖 Certbot 2.0 using ECDSA by Default
 <details>
-<summary>ADR</summary>
+<summary>Details</summary>
 
 ```
 Status: Deployed🚀 
@@ -222,7 +222,7 @@ Certbot 2.0 Checklist
 
 ### 📖 Certbot Using Snap Updates
 <details>
-<summary>ADR</summary>
+<summary>Details</summary>
 
 ```
 Status: Deployed 🚀 
@@ -256,7 +256,7 @@ The standard app delivery model across different operating systems and distros i
 
 ### 📖 Certbot Auto Deprecation
 <details>
-<summary>ADR</summary>
+<summary>Details</summary>
 
 ```
 Status: Deployed 🚀 
