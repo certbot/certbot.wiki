@@ -1,7 +1,48 @@
 # 📓ADRs
 Documentation of major architectural (and sometimes policy) changes in Certbot
 
+### 📖 Deprecation of TLS-ALPN-01 support
+
+```
+Status: Pending
+Decision Date: April 2025
+```
+**Context**
+
+An issue from 2018 has been open for some requesting official `TLS-ALPN-01` support in Certbot. The team finally discussed this to make a final decision on whether or not to fully support it.
+We came to the conclusion to not do so going forward and remove the remaining code to deprecate `TLS-ALPN-01` fully from the repo.
+
+**Decision Drivers**
+
+We'd only be able to add `TLS-ALPN-01` challenges to Certbot's standalone plugin (and not `nginx` or `apache`), it serves a somewhat niche and unergonomic use case where Certbot must cause downtime via hooks to perform the challenge. 
+
+**Decision Outcome**
+
+Going forward we will encourage users who can't use the `HTTP-01` challenge to instead use `DNS-01`.
+
+**Consequences and Concerns**
+
+We know that are users who wanted `TLS-ALPN-01` because there are use cases where they can't use either `HTTP-01` or `DNS-01`. Unfortunately, the best alternatives we have for them is to investigate servers which can perform `TLS-ALPN-01` challenges natively, such as Caddy or Traefik. there's also acme.sh, which supports `TLS-ALPN-01` as well. 
+
+We'd hoped web servers would support it so it would be easy to use, but since they didn't, it only fits Certbot's less smooth workflow. Which doesn't align with our product vision for our users.
+
+**Links for Further Context**
+
+* Discussion: https://github.com/certbot/certbot/issues/6724
+* https://community.letsencrypt.org/t/which-client-support-tls-alpn-challenge/75859/2
+* https://community.letsencrypt.org/t/how-does-tls-alpn-01-fit-into-the-simple-solution/138540
+
+**Roadmap**
+
+- [ ] Deprecation notices in Certbot `4.1`
+- [ ] Deprecation of TLS-ALPN-01 in Certbot `5.0`
+
+
+***
+
+
 ### 📖 Update to Certbot's Version Policy and End of Life Support on Previous Major Versions
+<details>
 
 ```
 Status:  Established
@@ -38,5 +79,4 @@ The most obvious concern is leaving users behind who rely on previous major vers
 - [x] Certbot `3.#.[#]` release observation period
 - [x] Certbot `5.0` Planning/ `3.#.[#]` observation evaluation
 - [ ] Certbot `5.0` release/`3.[#].x` no longer supported/Certbot `4.#.[#]` release observation period.
-
-    ...
+</details>
