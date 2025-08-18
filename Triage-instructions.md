@@ -46,17 +46,7 @@ With that in mind, I’d like to encourage everyone to get outside their comfort
 
 ### Reviewing hosting providers requests
 
-Some tips for reviewing updates to `hosting_providers.json`:
-
-- Make sure they've filled out `name`, `link`, `category`, and `reviewed`.
-- `reviewed` should be a date in format `2019.7.11`
-- `link` is usually a link to their main page; it's where clicking on the name will go
-- for `category`, see descriptions [here](https://certbot.eff.org/hosting_providers/).
-  - they have to provide evidence for `full`/`partial` in the link(s) they provide. you'll want to double-check these for accuracy.
-  - only one of `tutorial`, `announcement`, `plan` will show up, in that order. `partial` should have `tutorial`. if `full` has `tutorial`, either research or ask the author if that's an error -- `full` providers shouldn't need a tutorial to turn on https. some have the link anyway, for example with instructions of what to do if something goes wrong and the automatic https doesn't work.
-  - if they offer multiple products, they can either split into two entries or note it in the `note` field. I personally think if they're doing the latter it should go under the highest category, but use your discretion.
-- the `note` field is good for things like noting which of their products have https, or that the site is available only in certain languages. it's not meant to advertise the hosting provider's site/offerings.
-- all unused fields should be `""`
+For tips on reviewing updates to `hosting_providers.json` in the website repo, see [the repo's README](https://github.com/certbot/website?tab=readme-ov-file#hosting-providers-list).
 
 Some potentially helpful form text:
 
