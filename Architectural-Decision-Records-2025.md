@@ -34,7 +34,7 @@ We'd hoped web servers would support it so it would be easy to use, but since th
 
 **Roadmap**
 
-- [ ] Deprecation notices in Certbot `4.1`
+- [x] Deprecation notices in Certbot `4.1`
 - [ ] Deprecation of TLS-ALPN-01 in Certbot `5.0`
 
 
