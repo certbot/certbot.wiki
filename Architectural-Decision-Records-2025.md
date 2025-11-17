@@ -1,11 +1,11 @@
 # 📓ADRs
 Documentation of major architectural (and sometimes policy) changes in Certbot
 
-### 📖 Deprecation of TLS-ALPN-01 support
+### 📖 [Deprecation of TLS-ALPN-01 support](https://github.com/certbot/certbot/releases/tag/v4.1.0)
 
 ```
-Status: Pending
-Decision Date: April 2025
+Status: Deployed
+Decision Date: June 2025
 ```
 **Context**
 
