@@ -78,5 +78,5 @@ The most obvious concern is leaving users behind who rely on previous major vers
 - [x] Certbot `2.0` no longer supported with `4.0`
 - [x] Certbot `3.#.[#]` release observation period
 - [x] Certbot `5.0` Planning/ `3.#.[#]` observation evaluation
-- [ ] Certbot `5.0` release/`3.[#].x` no longer supported/Certbot `4.#.[#]` release observation period.
+- [x] Certbot `5.0` release/`3.[#].x` no longer supported/Certbot `4.#.[#]` release observation period.
 </details>
