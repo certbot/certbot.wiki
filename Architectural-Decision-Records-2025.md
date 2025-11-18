@@ -1,6 +1,44 @@
 # 📓ADRs
 Documentation of major architectural (and sometimes policy) changes in Certbot
 
+### 📖 [Short Lived Certificate Support](https://community.letsencrypt.org/t/certbot-4-0-0-released/236108)
+
+```
+Status: Deployed
+Decision Date: April 2025
+```
+**Context**
+
+Certbot is now supporting Let’s Encrypt’s [new capability for six day certificates](https://letsencrypt.org/2025/01/16/6-day-and-ip-certs/) through:
+- [ACME profiles](https://letsencrypt.org/2025/01/09/acme-profiles/).
+- Flexible renewal times 1/3rd of lifetime left and (1/2 of lifetime left if the lifetime is shorter than 10 days)
+- Support for ACME Renewal API
+
+**Decision Drivers**
+
+We want to continue to offer the latest in automated security for web severs and provide flexible options for our users. 
+
+**Decision Outcome**
+
+Our users are now prepared for the new offerings from Let's Encrypt 6-day certificates and other CAs offering shorter lifetimes via ACME.
+
+**Consequences and Concerns**
+
+
+
+**Links for Further Context**
+
+* https://www.eff.org/deeplinks/2025/04/certbot-40-long-live-short-lived-certs
+
+
+**Roadmap**
+
+- [x] ACME Profiles deployed
+- [x] ARI deployed
+
+***
+
+
 ### 📖 [Deprecation of TLS-ALPN-01 support](https://github.com/certbot/certbot/releases/tag/v4.1.0)
 
 ```
