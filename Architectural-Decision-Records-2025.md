@@ -24,12 +24,11 @@ Our users are now prepared for the new offerings from Let's Encrypt 6-day certif
 
 **Consequences and Concerns**
 
-
+This new thread of work has resulted in us amending renewal behavior with the new ARI support by building out [ARI Retry Caching](https://github.com/certbot/certbot/issues/10355).
 
 **Links for Further Context**
 
 * https://www.eff.org/deeplinks/2025/04/certbot-40-long-live-short-lived-certs
-
 
 **Roadmap**
 
