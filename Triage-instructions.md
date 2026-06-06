@@ -10,6 +10,7 @@ On Certbot's repositories:
  - [ ] Respond to any new [mentions](https://community.letsencrypt.org/g/certbot-devs/activity/mentions) or [messages](https://community.letsencrypt.org/g/certbot-devs/messages/inbox) to certbot-devs.
  - [ ] Check the state of the PRs you have assigned to you. This could include a nice ping (“I’ll get to this later!”) just to let the other party know you haven’t abandoned it.
  - [ ] Check the state of any issues you have assigned to you.
+ - [ ] Check the current milestone for any work you want slotted in the next release
 
 You can find all unlabeled and unassigned issues and PRs on Certbot's repositories at https://github.com/issues?q=is%3Aopen+no%3Alabel+no%3Aassignee+user%3Acertbot
 
@@ -41,7 +42,6 @@ With that in mind, I’d like to encourage everyone to get outside their comfort
 
 * Erica knows Nginx, storage, and cert management best
 * Will knows about packaging, tooling, and testing
-* Adrien knows Windows, Docker, and our CI setup best
 * Brad knows a bit about everything
 
 ### Reviewing hosting providers requests
