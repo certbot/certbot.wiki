@@ -23,7 +23,7 @@ We want to offer the latest support for our users and are actively working on im
 
 **Consequences and Concerns**
 
-We have existing DNS plugins that we still should decide on the best path forward. 
+We have existing DNS plugins that we still should decide on the best path forward. After period of evangelizing and evaluation of DNS-PERSIST-01 usage, we can revisit this area.
 
 **Links for Further Context**
 
@@ -36,4 +36,4 @@ We have existing DNS plugins that we still should decide on the best path forwar
 
 - [ ] DNS-PERIST-01 Deployment
 - [ ] Evangelizing period for users requesting new plugins: Like updating the Instructions Generator
-- [ ] DNS Plugins decision after period of evangelizing and evaluation of DNS-PERSIST-01 usage
+- [ ] DNS Plugins decision
