@@ -23,7 +23,7 @@ We want to offer the latest support for our users and are actively working on im
 
 **Consequences and Concerns**
 
-We have existing DNS plugins that we still should decide on the best path forward. After period of evangelizing and evaluation of DNS-PERSIST-01 usage, we can revisit this area.
+We have existing DNS plugins that we still have to consider. After period of evangelizing and evaluation of DNS-PERSIST-01 usage, we will be de-emphasizing support of our DNS plugins and recommending people switch over. We won't immediately remove support, but may consider rewriting the exiting once in a more condensed format. Like porting all plugins to Lexicon, since many already are written to support it.
 
 **Links for Further Context**
 
@@ -36,4 +36,4 @@ We have existing DNS plugins that we still should decide on the best path forwar
 
 - [ ] DNS-PERIST-01 Deployment
 - [ ] Evangelizing period for users requesting new plugins: Like updating the Instructions Generator
-- [ ] DNS Plugins decision
+- [ ] DNS Plugins de-emphasis and restructuring for leaner support
