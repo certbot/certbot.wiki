@@ -2,7 +2,6 @@
 
 Documentation of major architectural (and sometimes policy) changes in Certbot
 
-
 ### 📖 DNS-PERSIST-01 Support and our Existing DNS Plugins
 
 ```
@@ -20,7 +19,7 @@ It will allow Certbot to decrease our maintenance burden by offering an option t
 
 **Decision Outcome**
 
-We want to offer the latest support for our users and are actively working on implementing this new challenge. As well as the documentation for it in our instructions generator.
+We want to offer the latest support for our users and are actively working on implementing this new challenge.
 
 **Consequences and Concerns**
 
