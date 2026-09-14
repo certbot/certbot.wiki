@@ -32,7 +32,6 @@ This new thread of work has resulted in us amending renewal behavior with the ne
 **Roadmap**
 
 - [x] ACME Profiles deployed
-- [x] ARI deployed
 
 ***
 
