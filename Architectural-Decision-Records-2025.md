@@ -1,7 +1,7 @@
 # 📓ADRs
 Documentation of major architectural (and sometimes policy) changes in Certbot
 
-### 📖 [Short Lived Certificate Support](https://community.letsencrypt.org/t/certbot-4-0-0-released/236108)
+### 📖 [Short Lived Certificate Support with ACME Enhancements](https://community.letsencrypt.org/t/certbot-4-0-0-released/236108)
 
 ```
 Status: Deployed
@@ -12,7 +12,6 @@ Decision Date: April 2025
 Certbot is now supporting Let’s Encrypt’s [new capability for six day certificates](https://letsencrypt.org/2025/01/16/6-day-and-ip-certs/) through:
 - [ACME profiles](https://letsencrypt.org/2025/01/09/acme-profiles/).
 - Flexible renewal times 1/3rd of lifetime left and (1/2 of lifetime left if the lifetime is shorter than 10 days)
-- Support for ACME Renewal Information API
 
 **Decision Drivers**
 
