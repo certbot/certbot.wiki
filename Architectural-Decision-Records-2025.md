@@ -16,7 +16,7 @@ Certbot is now supporting Let’s Encrypt’s [new capability for six day certif
 
 **Decision Drivers**
 
-We want to continue to offer the latest in automated security for web severs and provide flexible options for our users. 
+We want to continue to offer the latest in automated security for web servers and provide flexible options for our users. 
 
 **Decision Outcome**
 
